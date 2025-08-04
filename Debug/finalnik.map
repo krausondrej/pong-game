@@ -1,0 +1,1962 @@
+Archive member included because of file (symbol)
+
+c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m\libgcc.a(_udivsi3.o)
+                              ./Project_Settings/Startup_Code/system_MKL25Z4.o (__aeabi_uidiv)
+c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m\libgcc.a(_dvmd_tls.o)
+                              c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m\libgcc.a(_udivsi3.o) (__aeabi_idiv0)
+c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-exit.o)
+                              c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m/crt0.o (exit)
+c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-impure.o)
+                              c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-exit.o) (_global_impure_ptr)
+c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-init.o)
+                              c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m/crt0.o (__libc_init_array)
+c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-memcpy-stub.o)
+                              ./Sources/FreeRTOS/src/queue.o (memcpy)
+c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-memset.o)
+                              c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m/crt0.o (memset)
+c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-rand.o)
+                              ./Sources/main.o (srand)
+c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-sprintf.o)
+                              ./Sources/main.o (sprintf)
+c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-svfprintf.o)
+                              c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-sprintf.o) (_svfprintf_r)
+c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-vfprintf_i.o)
+                              c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-svfprintf.o) (_printf_i)
+c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-malloc.o)
+                              c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-rand.o) (malloc)
+c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-memchr-stub.o)
+                              c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-svfprintf.o) (memchr)
+c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-memmove.o)
+                              c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-svfprintf.o) (memmove)
+c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-nano-freer.o)
+                              c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-svfprintf.o) (_free_r)
+c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-nano-mallocr.o)
+                              c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-svfprintf.o) (_malloc_r)
+c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-nano-reallocr.o)
+                              c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-svfprintf.o) (_realloc_r)
+c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-sbrkr.o)
+                              c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-nano-mallocr.o) (_sbrk_r)
+c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-strlen.o)
+                              c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-vfprintf_i.o) (strlen)
+c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-nano-msizer.o)
+                              c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-nano-reallocr.o) (_malloc_usable_size_r)
+c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-reent.o)
+                              c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-sbrkr.o) (errno)
+c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m\libgcc.a(_muldi3.o)
+                              c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-rand.o) (__aeabi_lmul)
+c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libnosys.a(sbrk.o)
+                              c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-sbrkr.o) (_sbrk)
+c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libnosys.a(_exit.o)
+                              c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-exit.o) (_exit)
+
+Allocating common symbols
+Common symbol       size              file
+
+pomX                0x1               ./Sources/glcd.o
+errno               0x4               c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-reent.o)
+curX                0x1               ./Sources/glcd.o
+barva               0x1               ./Sources/glcd.o
+curY                0x1               ./Sources/glcd.o
+pomY                0x1               ./Sources/glcd.o
+result              0x5               ./Sources/main.o
+DDRAM               0x400             ./Sources/glcd.o
+
+Discarded input sections
+
+ .text          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m/crti.o
+ .data          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m/crti.o
+ .bss           0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m/crti.o
+ .data          0x00000000        0x4 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m/crtbegin.o
+ .data          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m/crt0.o
+ .bss           0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m/crt0.o
+ .ARM.extab     0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m/crt0.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/croutine.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/croutine.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/croutine.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/croutine.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/croutine.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/croutine.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/croutine.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/croutine.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/croutine.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/croutine.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/croutine.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/croutine.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/croutine.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/croutine.o
+ .text          0x00000000        0x0 ./Sources/FreeRTOS/src/croutine.o
+ .data          0x00000000        0x0 ./Sources/FreeRTOS/src/croutine.o
+ .bss           0x00000000        0x0 ./Sources/FreeRTOS/src/croutine.o
+ .bss.pxReadyCoRoutineLists
+                0x00000000       0x28 ./Sources/FreeRTOS/src/croutine.o
+ .bss.xDelayedCoRoutineList1
+                0x00000000       0x14 ./Sources/FreeRTOS/src/croutine.o
+ .bss.xDelayedCoRoutineList2
+                0x00000000       0x14 ./Sources/FreeRTOS/src/croutine.o
+ .bss.pxDelayedCoRoutineList
+                0x00000000        0x4 ./Sources/FreeRTOS/src/croutine.o
+ .bss.pxOverflowDelayedCoRoutineList
+                0x00000000        0x4 ./Sources/FreeRTOS/src/croutine.o
+ .bss.xPendingReadyCoRoutineList
+                0x00000000       0x14 ./Sources/FreeRTOS/src/croutine.o
+ .bss.pxCurrentCoRoutine
+                0x00000000        0x4 ./Sources/FreeRTOS/src/croutine.o
+ .bss.uxTopCoRoutineReadyPriority
+                0x00000000        0x4 ./Sources/FreeRTOS/src/croutine.o
+ .bss.xCoRoutineTickCount
+                0x00000000        0x4 ./Sources/FreeRTOS/src/croutine.o
+ .bss.xLastTickCount
+                0x00000000        0x4 ./Sources/FreeRTOS/src/croutine.o
+ .bss.xPassedTicks
+                0x00000000        0x4 ./Sources/FreeRTOS/src/croutine.o
+ .text.xCoRoutineCreate
+                0x00000000       0xcc ./Sources/FreeRTOS/src/croutine.o
+ .text.vCoRoutineAddToDelayedList
+                0x00000000       0x84 ./Sources/FreeRTOS/src/croutine.o
+ .text.prvCheckPendingReadyList
+                0x00000000       0x74 ./Sources/FreeRTOS/src/croutine.o
+ .text.prvCheckDelayedList
+                0x00000000       0xf0 ./Sources/FreeRTOS/src/croutine.o
+ .text.vCoRoutineSchedule
+                0x00000000       0xa0 ./Sources/FreeRTOS/src/croutine.o
+ .text.prvInitialiseCoRoutineLists
+                0x00000000       0x70 ./Sources/FreeRTOS/src/croutine.o
+ .text.xCoRoutineRemoveFromEventList
+                0x00000000       0x54 ./Sources/FreeRTOS/src/croutine.o
+ .debug_info    0x00000000      0x4be ./Sources/FreeRTOS/src/croutine.o
+ .debug_abbrev  0x00000000      0x181 ./Sources/FreeRTOS/src/croutine.o
+ .debug_aranges
+                0x00000000       0x50 ./Sources/FreeRTOS/src/croutine.o
+ .debug_ranges  0x00000000       0x40 ./Sources/FreeRTOS/src/croutine.o
+ .debug_macro   0x00000000       0xc6 ./Sources/FreeRTOS/src/croutine.o
+ .debug_macro   0x00000000      0x808 ./Sources/FreeRTOS/src/croutine.o
+ .debug_macro   0x00000000      0x166 ./Sources/FreeRTOS/src/croutine.o
+ .debug_macro   0x00000000      0x212 ./Sources/FreeRTOS/src/croutine.o
+ .debug_macro   0x00000000       0x16 ./Sources/FreeRTOS/src/croutine.o
+ .debug_macro   0x00000000       0x44 ./Sources/FreeRTOS/src/croutine.o
+ .debug_macro   0x00000000      0x209 ./Sources/FreeRTOS/src/croutine.o
+ .debug_macro   0x00000000       0x40 ./Sources/FreeRTOS/src/croutine.o
+ .debug_macro   0x00000000       0xd5 ./Sources/FreeRTOS/src/croutine.o
+ .debug_macro   0x00000000       0x12 ./Sources/FreeRTOS/src/croutine.o
+ .debug_macro   0x00000000       0x1f ./Sources/FreeRTOS/src/croutine.o
+ .debug_macro   0x00000000       0x79 ./Sources/FreeRTOS/src/croutine.o
+ .debug_macro   0x00000000       0x69 ./Sources/FreeRTOS/src/croutine.o
+ .debug_macro   0x00000000      0x314 ./Sources/FreeRTOS/src/croutine.o
+ .debug_macro   0x00000000       0x49 ./Sources/FreeRTOS/src/croutine.o
+ .debug_line    0x00000000      0x3db ./Sources/FreeRTOS/src/croutine.o
+ .debug_str     0x00000000     0x675a ./Sources/FreeRTOS/src/croutine.o
+ .comment       0x00000000       0x71 ./Sources/FreeRTOS/src/croutine.o
+ .ARM.attributes
+                0x00000000       0x32 ./Sources/FreeRTOS/src/croutine.o
+ .debug_frame   0x00000000       0xf0 ./Sources/FreeRTOS/src/croutine.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/event_groups.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/event_groups.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/event_groups.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/event_groups.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/event_groups.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/event_groups.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/event_groups.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/event_groups.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/event_groups.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/event_groups.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/event_groups.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/event_groups.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/event_groups.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/event_groups.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/event_groups.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/event_groups.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/event_groups.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/event_groups.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/event_groups.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/event_groups.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/event_groups.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/event_groups.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/event_groups.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/event_groups.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/event_groups.o
+ .text          0x00000000        0x0 ./Sources/FreeRTOS/src/event_groups.o
+ .data          0x00000000        0x0 ./Sources/FreeRTOS/src/event_groups.o
+ .bss           0x00000000        0x0 ./Sources/FreeRTOS/src/event_groups.o
+ .text.xEventGroupCreate
+                0x00000000       0x30 ./Sources/FreeRTOS/src/event_groups.o
+ .text.xEventGroupSync
+                0x00000000      0x120 ./Sources/FreeRTOS/src/event_groups.o
+ .text.xEventGroupWaitBits
+                0x00000000      0x150 ./Sources/FreeRTOS/src/event_groups.o
+ .text.xEventGroupClearBits
+                0x00000000       0x40 ./Sources/FreeRTOS/src/event_groups.o
+ .text.xEventGroupClearBitsFromISR
+                0x00000000       0x40 ./Sources/FreeRTOS/src/event_groups.o
+ .text.xEventGroupSetBits
+                0x00000000       0xe8 ./Sources/FreeRTOS/src/event_groups.o
+ .text.vEventGroupDelete
+                0x00000000       0x54 ./Sources/FreeRTOS/src/event_groups.o
+ .text.vEventGroupSetBitsCallback
+                0x00000000       0x1c ./Sources/FreeRTOS/src/event_groups.o
+ .text.prvTestWaitCondition
+                0x00000000       0x40 ./Sources/FreeRTOS/src/event_groups.o
+ .debug_info    0x00000000      0x5e4 ./Sources/FreeRTOS/src/event_groups.o
+ .debug_abbrev  0x00000000      0x138 ./Sources/FreeRTOS/src/event_groups.o
+ .debug_aranges
+                0x00000000       0x60 ./Sources/FreeRTOS/src/event_groups.o
+ .debug_ranges  0x00000000       0x50 ./Sources/FreeRTOS/src/event_groups.o
+ .debug_macro   0x00000000      0x183 ./Sources/FreeRTOS/src/event_groups.o
+ .debug_macro   0x00000000      0x808 ./Sources/FreeRTOS/src/event_groups.o
+ .debug_macro   0x00000000       0x58 ./Sources/FreeRTOS/src/event_groups.o
+ .debug_macro   0x00000000       0x16 ./Sources/FreeRTOS/src/event_groups.o
+ .debug_macro   0x00000000       0x35 ./Sources/FreeRTOS/src/event_groups.o
+ .debug_macro   0x00000000       0xa3 ./Sources/FreeRTOS/src/event_groups.o
+ .debug_macro   0x00000000       0x16 ./Sources/FreeRTOS/src/event_groups.o
+ .debug_macro   0x00000000      0x10e ./Sources/FreeRTOS/src/event_groups.o
+ .debug_macro   0x00000000       0x7f ./Sources/FreeRTOS/src/event_groups.o
+ .debug_macro   0x00000000       0x4a ./Sources/FreeRTOS/src/event_groups.o
+ .debug_macro   0x00000000       0x52 ./Sources/FreeRTOS/src/event_groups.o
+ .debug_macro   0x00000000       0x16 ./Sources/FreeRTOS/src/event_groups.o
+ .debug_macro   0x00000000       0x43 ./Sources/FreeRTOS/src/event_groups.o
+ .debug_macro   0x00000000      0x180 ./Sources/FreeRTOS/src/event_groups.o
+ .debug_macro   0x00000000       0x22 ./Sources/FreeRTOS/src/event_groups.o
+ .debug_macro   0x00000000      0x212 ./Sources/FreeRTOS/src/event_groups.o
+ .debug_macro   0x00000000      0x20f ./Sources/FreeRTOS/src/event_groups.o
+ .debug_macro   0x00000000       0x40 ./Sources/FreeRTOS/src/event_groups.o
+ .debug_macro   0x00000000       0xd5 ./Sources/FreeRTOS/src/event_groups.o
+ .debug_macro   0x00000000       0x12 ./Sources/FreeRTOS/src/event_groups.o
+ .debug_macro   0x00000000       0x1f ./Sources/FreeRTOS/src/event_groups.o
+ .debug_macro   0x00000000       0x79 ./Sources/FreeRTOS/src/event_groups.o
+ .debug_macro   0x00000000       0x69 ./Sources/FreeRTOS/src/event_groups.o
+ .debug_macro   0x00000000      0x314 ./Sources/FreeRTOS/src/event_groups.o
+ .debug_macro   0x00000000       0x97 ./Sources/FreeRTOS/src/event_groups.o
+ .debug_macro   0x00000000       0x19 ./Sources/FreeRTOS/src/event_groups.o
+ .debug_line    0x00000000      0x4e4 ./Sources/FreeRTOS/src/event_groups.o
+ .debug_str     0x00000000     0x7da9 ./Sources/FreeRTOS/src/event_groups.o
+ .comment       0x00000000       0x71 ./Sources/FreeRTOS/src/event_groups.o
+ .ARM.attributes
+                0x00000000       0x32 ./Sources/FreeRTOS/src/event_groups.o
+ .debug_frame   0x00000000      0x130 ./Sources/FreeRTOS/src/event_groups.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/heap_1.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/heap_1.o
+ .text          0x00000000        0x0 ./Sources/FreeRTOS/src/heap_1.o
+ .data          0x00000000        0x0 ./Sources/FreeRTOS/src/heap_1.o
+ .bss           0x00000000        0x0 ./Sources/FreeRTOS/src/heap_1.o
+ .debug_info    0x00000000       0x1d ./Sources/FreeRTOS/src/heap_1.o
+ .debug_abbrev  0x00000000       0x11 ./Sources/FreeRTOS/src/heap_1.o
+ .debug_aranges
+                0x00000000       0x18 ./Sources/FreeRTOS/src/heap_1.o
+ .debug_macro   0x00000000       0x1a ./Sources/FreeRTOS/src/heap_1.o
+ .debug_macro   0x00000000      0x808 ./Sources/FreeRTOS/src/heap_1.o
+ .debug_macro   0x00000000      0x212 ./Sources/FreeRTOS/src/heap_1.o
+ .debug_line    0x00000000       0x87 ./Sources/FreeRTOS/src/heap_1.o
+ .debug_str     0x00000000     0x2d8e ./Sources/FreeRTOS/src/heap_1.o
+ .comment       0x00000000       0x71 ./Sources/FreeRTOS/src/heap_1.o
+ .ARM.attributes
+                0x00000000       0x32 ./Sources/FreeRTOS/src/heap_1.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/heap_2.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/heap_2.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/heap_2.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/heap_2.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/heap_2.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/heap_2.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/heap_2.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/heap_2.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/heap_2.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/heap_2.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/heap_2.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/heap_2.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/heap_2.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/heap_2.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/heap_2.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/heap_2.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/heap_2.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/heap_2.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/heap_2.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/heap_2.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/heap_2.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/heap_2.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/heap_2.o
+ .text          0x00000000        0x0 ./Sources/FreeRTOS/src/heap_2.o
+ .data          0x00000000        0x0 ./Sources/FreeRTOS/src/heap_2.o
+ .bss           0x00000000        0x0 ./Sources/FreeRTOS/src/heap_2.o
+ .rodata.heapSTRUCT_SIZE
+                0x00000000        0x2 ./Sources/FreeRTOS/src/heap_2.o
+ .text.xPortGetFreeHeapSize
+                0x00000000       0x14 ./Sources/FreeRTOS/src/heap_2.o
+ .text.vPortInitialiseBlocks
+                0x00000000        0x8 ./Sources/FreeRTOS/src/heap_2.o
+ .debug_macro   0x00000000      0x808 ./Sources/FreeRTOS/src/heap_2.o
+ .debug_macro   0x00000000      0x212 ./Sources/FreeRTOS/src/heap_2.o
+ .debug_macro   0x00000000       0x58 ./Sources/FreeRTOS/src/heap_2.o
+ .debug_macro   0x00000000       0x16 ./Sources/FreeRTOS/src/heap_2.o
+ .debug_macro   0x00000000       0x35 ./Sources/FreeRTOS/src/heap_2.o
+ .debug_macro   0x00000000       0xa3 ./Sources/FreeRTOS/src/heap_2.o
+ .debug_macro   0x00000000       0x16 ./Sources/FreeRTOS/src/heap_2.o
+ .debug_macro   0x00000000      0x10e ./Sources/FreeRTOS/src/heap_2.o
+ .debug_macro   0x00000000       0x7f ./Sources/FreeRTOS/src/heap_2.o
+ .debug_macro   0x00000000       0x4a ./Sources/FreeRTOS/src/heap_2.o
+ .debug_macro   0x00000000       0x52 ./Sources/FreeRTOS/src/heap_2.o
+ .debug_macro   0x00000000       0x16 ./Sources/FreeRTOS/src/heap_2.o
+ .debug_macro   0x00000000       0x43 ./Sources/FreeRTOS/src/heap_2.o
+ .debug_macro   0x00000000      0x180 ./Sources/FreeRTOS/src/heap_2.o
+ .debug_macro   0x00000000       0x22 ./Sources/FreeRTOS/src/heap_2.o
+ .debug_macro   0x00000000      0x20f ./Sources/FreeRTOS/src/heap_2.o
+ .debug_macro   0x00000000       0x40 ./Sources/FreeRTOS/src/heap_2.o
+ .debug_macro   0x00000000       0xd5 ./Sources/FreeRTOS/src/heap_2.o
+ .debug_macro   0x00000000       0x12 ./Sources/FreeRTOS/src/heap_2.o
+ .debug_macro   0x00000000       0x1f ./Sources/FreeRTOS/src/heap_2.o
+ .debug_macro   0x00000000       0x79 ./Sources/FreeRTOS/src/heap_2.o
+ .debug_macro   0x00000000       0x69 ./Sources/FreeRTOS/src/heap_2.o
+ .debug_macro   0x00000000      0x314 ./Sources/FreeRTOS/src/heap_2.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/heap_3.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/heap_3.o
+ .text          0x00000000        0x0 ./Sources/FreeRTOS/src/heap_3.o
+ .data          0x00000000        0x0 ./Sources/FreeRTOS/src/heap_3.o
+ .bss           0x00000000        0x0 ./Sources/FreeRTOS/src/heap_3.o
+ .debug_info    0x00000000       0x1d ./Sources/FreeRTOS/src/heap_3.o
+ .debug_abbrev  0x00000000       0x11 ./Sources/FreeRTOS/src/heap_3.o
+ .debug_aranges
+                0x00000000       0x18 ./Sources/FreeRTOS/src/heap_3.o
+ .debug_macro   0x00000000       0x1a ./Sources/FreeRTOS/src/heap_3.o
+ .debug_macro   0x00000000      0x808 ./Sources/FreeRTOS/src/heap_3.o
+ .debug_macro   0x00000000      0x212 ./Sources/FreeRTOS/src/heap_3.o
+ .debug_line    0x00000000       0x87 ./Sources/FreeRTOS/src/heap_3.o
+ .debug_str     0x00000000     0x2d8e ./Sources/FreeRTOS/src/heap_3.o
+ .comment       0x00000000       0x71 ./Sources/FreeRTOS/src/heap_3.o
+ .ARM.attributes
+                0x00000000       0x32 ./Sources/FreeRTOS/src/heap_3.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/heap_4.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/heap_4.o
+ .text          0x00000000        0x0 ./Sources/FreeRTOS/src/heap_4.o
+ .data          0x00000000        0x0 ./Sources/FreeRTOS/src/heap_4.o
+ .bss           0x00000000        0x0 ./Sources/FreeRTOS/src/heap_4.o
+ .debug_info    0x00000000       0x1d ./Sources/FreeRTOS/src/heap_4.o
+ .debug_abbrev  0x00000000       0x11 ./Sources/FreeRTOS/src/heap_4.o
+ .debug_aranges
+                0x00000000       0x18 ./Sources/FreeRTOS/src/heap_4.o
+ .debug_macro   0x00000000       0x1a ./Sources/FreeRTOS/src/heap_4.o
+ .debug_macro   0x00000000      0x808 ./Sources/FreeRTOS/src/heap_4.o
+ .debug_macro   0x00000000      0x212 ./Sources/FreeRTOS/src/heap_4.o
+ .debug_line    0x00000000       0x87 ./Sources/FreeRTOS/src/heap_4.o
+ .debug_str     0x00000000     0x2d8e ./Sources/FreeRTOS/src/heap_4.o
+ .comment       0x00000000       0x71 ./Sources/FreeRTOS/src/heap_4.o
+ .ARM.attributes
+                0x00000000       0x32 ./Sources/FreeRTOS/src/heap_4.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/list.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/list.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/list.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/list.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/list.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/list.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/list.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/list.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/list.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/list.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/list.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/list.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/list.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/list.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/list.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/list.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/list.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/list.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/list.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/list.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/list.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/list.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/list.o
+ .text          0x00000000        0x0 ./Sources/FreeRTOS/src/list.o
+ .data          0x00000000        0x0 ./Sources/FreeRTOS/src/list.o
+ .bss           0x00000000        0x0 ./Sources/FreeRTOS/src/list.o
+ .debug_macro   0x00000000      0x808 ./Sources/FreeRTOS/src/list.o
+ .debug_macro   0x00000000       0x58 ./Sources/FreeRTOS/src/list.o
+ .debug_macro   0x00000000       0x16 ./Sources/FreeRTOS/src/list.o
+ .debug_macro   0x00000000       0x35 ./Sources/FreeRTOS/src/list.o
+ .debug_macro   0x00000000       0xa3 ./Sources/FreeRTOS/src/list.o
+ .debug_macro   0x00000000       0x16 ./Sources/FreeRTOS/src/list.o
+ .debug_macro   0x00000000      0x10e ./Sources/FreeRTOS/src/list.o
+ .debug_macro   0x00000000       0x7f ./Sources/FreeRTOS/src/list.o
+ .debug_macro   0x00000000       0x4a ./Sources/FreeRTOS/src/list.o
+ .debug_macro   0x00000000       0x52 ./Sources/FreeRTOS/src/list.o
+ .debug_macro   0x00000000       0x16 ./Sources/FreeRTOS/src/list.o
+ .debug_macro   0x00000000       0x43 ./Sources/FreeRTOS/src/list.o
+ .debug_macro   0x00000000      0x180 ./Sources/FreeRTOS/src/list.o
+ .debug_macro   0x00000000       0x22 ./Sources/FreeRTOS/src/list.o
+ .debug_macro   0x00000000      0x212 ./Sources/FreeRTOS/src/list.o
+ .debug_macro   0x00000000      0x20f ./Sources/FreeRTOS/src/list.o
+ .debug_macro   0x00000000       0x40 ./Sources/FreeRTOS/src/list.o
+ .debug_macro   0x00000000       0xd5 ./Sources/FreeRTOS/src/list.o
+ .debug_macro   0x00000000       0x12 ./Sources/FreeRTOS/src/list.o
+ .debug_macro   0x00000000       0x1f ./Sources/FreeRTOS/src/list.o
+ .debug_macro   0x00000000       0x79 ./Sources/FreeRTOS/src/list.o
+ .debug_macro   0x00000000       0x69 ./Sources/FreeRTOS/src/list.o
+ .debug_macro   0x00000000      0x314 ./Sources/FreeRTOS/src/list.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/queue.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/queue.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/queue.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/queue.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/queue.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/queue.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/queue.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/queue.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/queue.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/queue.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/queue.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/queue.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/queue.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/queue.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/queue.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/queue.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/queue.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/queue.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/queue.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/queue.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/queue.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/queue.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/queue.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/queue.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/queue.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/queue.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/queue.o
+ .text          0x00000000        0x0 ./Sources/FreeRTOS/src/queue.o
+ .data          0x00000000        0x0 ./Sources/FreeRTOS/src/queue.o
+ .bss           0x00000000        0x0 ./Sources/FreeRTOS/src/queue.o
+ .text.xQueueGenericReset
+                0x00000000       0xac ./Sources/FreeRTOS/src/queue.o
+ .text.xQueueGenericCreate
+                0x00000000       0x80 ./Sources/FreeRTOS/src/queue.o
+ .text.xQueueGetMutexHolder
+                0x00000000       0x30 ./Sources/FreeRTOS/src/queue.o
+ .text.xQueueGiveMutexRecursive
+                0x00000000       0x58 ./Sources/FreeRTOS/src/queue.o
+ .text.xQueueTakeMutexRecursive
+                0x00000000       0x64 ./Sources/FreeRTOS/src/queue.o
+ .text.xQueueCreateCountingSemaphore
+                0x00000000       0x50 ./Sources/FreeRTOS/src/queue.o
+ .text.xQueueGenericSendFromISR
+                0x00000000       0xcc ./Sources/FreeRTOS/src/queue.o
+ .text.xQueueReceiveFromISR
+                0x00000000       0xa8 ./Sources/FreeRTOS/src/queue.o
+ .text.xQueuePeekFromISR
+                0x00000000       0x70 ./Sources/FreeRTOS/src/queue.o
+ .text.uxQueueMessagesWaiting
+                0x00000000       0x2c ./Sources/FreeRTOS/src/queue.o
+ .text.uxQueueSpacesAvailable
+                0x00000000       0x34 ./Sources/FreeRTOS/src/queue.o
+ .text.uxQueueMessagesWaitingFromISR
+                0x00000000       0x24 ./Sources/FreeRTOS/src/queue.o
+ .text.vQueueDelete
+                0x00000000       0x38 ./Sources/FreeRTOS/src/queue.o
+ .text.xQueueIsQueueEmptyFromISR
+                0x00000000       0x30 ./Sources/FreeRTOS/src/queue.o
+ .text.xQueueIsQueueFullFromISR
+                0x00000000       0x34 ./Sources/FreeRTOS/src/queue.o
+ .debug_macro   0x00000000      0x808 ./Sources/FreeRTOS/src/queue.o
+ .debug_macro   0x00000000       0x58 ./Sources/FreeRTOS/src/queue.o
+ .debug_macro   0x00000000       0x16 ./Sources/FreeRTOS/src/queue.o
+ .debug_macro   0x00000000       0x35 ./Sources/FreeRTOS/src/queue.o
+ .debug_macro   0x00000000       0xa3 ./Sources/FreeRTOS/src/queue.o
+ .debug_macro   0x00000000       0x16 ./Sources/FreeRTOS/src/queue.o
+ .debug_macro   0x00000000      0x10e ./Sources/FreeRTOS/src/queue.o
+ .debug_macro   0x00000000       0x7f ./Sources/FreeRTOS/src/queue.o
+ .debug_macro   0x00000000       0x4a ./Sources/FreeRTOS/src/queue.o
+ .debug_macro   0x00000000       0x52 ./Sources/FreeRTOS/src/queue.o
+ .debug_macro   0x00000000       0x16 ./Sources/FreeRTOS/src/queue.o
+ .debug_macro   0x00000000       0x43 ./Sources/FreeRTOS/src/queue.o
+ .debug_macro   0x00000000      0x180 ./Sources/FreeRTOS/src/queue.o
+ .debug_macro   0x00000000       0x22 ./Sources/FreeRTOS/src/queue.o
+ .debug_macro   0x00000000      0x212 ./Sources/FreeRTOS/src/queue.o
+ .debug_macro   0x00000000      0x20f ./Sources/FreeRTOS/src/queue.o
+ .debug_macro   0x00000000       0x40 ./Sources/FreeRTOS/src/queue.o
+ .debug_macro   0x00000000       0xd5 ./Sources/FreeRTOS/src/queue.o
+ .debug_macro   0x00000000       0x12 ./Sources/FreeRTOS/src/queue.o
+ .debug_macro   0x00000000       0x1f ./Sources/FreeRTOS/src/queue.o
+ .debug_macro   0x00000000       0x79 ./Sources/FreeRTOS/src/queue.o
+ .debug_macro   0x00000000       0x69 ./Sources/FreeRTOS/src/queue.o
+ .debug_macro   0x00000000      0x314 ./Sources/FreeRTOS/src/queue.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/tasks.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/tasks.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/tasks.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/tasks.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/tasks.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/tasks.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/tasks.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/tasks.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/tasks.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/tasks.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/tasks.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/tasks.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/tasks.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/tasks.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/tasks.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/tasks.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/tasks.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/tasks.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/tasks.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/tasks.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/tasks.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/tasks.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/tasks.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/tasks.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/tasks.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/tasks.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/tasks.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/tasks.o
+ .text          0x00000000        0x0 ./Sources/FreeRTOS/src/tasks.o
+ .data          0x00000000        0x0 ./Sources/FreeRTOS/src/tasks.o
+ .bss           0x00000000        0x0 ./Sources/FreeRTOS/src/tasks.o
+ .text.vTaskDelayUntil
+                0x00000000       0xc0 ./Sources/FreeRTOS/src/tasks.o
+ .text.uxTaskPriorityGet
+                0x00000000       0x34 ./Sources/FreeRTOS/src/tasks.o
+ .text.vTaskPrioritySet
+                0x00000000      0x120 ./Sources/FreeRTOS/src/tasks.o
+ .text.vTaskSuspend
+                0x00000000       0xb0 ./Sources/FreeRTOS/src/tasks.o
+ .text.prvTaskIsTaskSuspended
+                0x00000000       0x60 ./Sources/FreeRTOS/src/tasks.o
+ .text.vTaskResume
+                0x00000000       0x9c ./Sources/FreeRTOS/src/tasks.o
+ .text.xTaskResumeFromISR
+                0x00000000       0xb4 ./Sources/FreeRTOS/src/tasks.o
+ .text.vTaskEndScheduler
+                0x00000000       0x18 ./Sources/FreeRTOS/src/tasks.o
+ .text.xTaskGetTickCountFromISR
+                0x00000000       0x24 ./Sources/FreeRTOS/src/tasks.o
+ .text.uxTaskGetNumberOfTasks
+                0x00000000       0x14 ./Sources/FreeRTOS/src/tasks.o
+ .text.vTaskPlaceOnUnorderedEventList
+                0x00000000       0x8c ./Sources/FreeRTOS/src/tasks.o
+ .text.xTaskRemoveFromUnorderedEventList
+                0x00000000       0xb0 ./Sources/FreeRTOS/src/tasks.o
+ .text.prvTaskCheckFreeStackSpace
+                0x00000000       0x34 ./Sources/FreeRTOS/src/tasks.o
+ .text.uxTaskGetStackHighWaterMark
+                0x00000000       0x38 ./Sources/FreeRTOS/src/tasks.o
+ .text.uxTaskResetEventItemValue
+                0x00000000       0x2c ./Sources/FreeRTOS/src/tasks.o
+ .debug_macro   0x00000000      0x808 ./Sources/FreeRTOS/src/tasks.o
+ .debug_macro   0x00000000       0x58 ./Sources/FreeRTOS/src/tasks.o
+ .debug_macro   0x00000000       0x16 ./Sources/FreeRTOS/src/tasks.o
+ .debug_macro   0x00000000       0x35 ./Sources/FreeRTOS/src/tasks.o
+ .debug_macro   0x00000000       0xa3 ./Sources/FreeRTOS/src/tasks.o
+ .debug_macro   0x00000000       0x16 ./Sources/FreeRTOS/src/tasks.o
+ .debug_macro   0x00000000      0x10e ./Sources/FreeRTOS/src/tasks.o
+ .debug_macro   0x00000000       0x7f ./Sources/FreeRTOS/src/tasks.o
+ .debug_macro   0x00000000       0x4a ./Sources/FreeRTOS/src/tasks.o
+ .debug_macro   0x00000000       0x52 ./Sources/FreeRTOS/src/tasks.o
+ .debug_macro   0x00000000       0x16 ./Sources/FreeRTOS/src/tasks.o
+ .debug_macro   0x00000000       0x43 ./Sources/FreeRTOS/src/tasks.o
+ .debug_macro   0x00000000      0x180 ./Sources/FreeRTOS/src/tasks.o
+ .debug_macro   0x00000000       0x22 ./Sources/FreeRTOS/src/tasks.o
+ .debug_macro   0x00000000      0x2a6 ./Sources/FreeRTOS/src/tasks.o
+ .debug_macro   0x00000000       0x10 ./Sources/FreeRTOS/src/tasks.o
+ .debug_macro   0x00000000       0x35 ./Sources/FreeRTOS/src/tasks.o
+ .debug_macro   0x00000000      0x212 ./Sources/FreeRTOS/src/tasks.o
+ .debug_macro   0x00000000      0x20f ./Sources/FreeRTOS/src/tasks.o
+ .debug_macro   0x00000000       0x40 ./Sources/FreeRTOS/src/tasks.o
+ .debug_macro   0x00000000       0xd5 ./Sources/FreeRTOS/src/tasks.o
+ .debug_macro   0x00000000       0x12 ./Sources/FreeRTOS/src/tasks.o
+ .debug_macro   0x00000000       0x1f ./Sources/FreeRTOS/src/tasks.o
+ .debug_macro   0x00000000       0x79 ./Sources/FreeRTOS/src/tasks.o
+ .debug_macro   0x00000000       0x69 ./Sources/FreeRTOS/src/tasks.o
+ .debug_macro   0x00000000      0x314 ./Sources/FreeRTOS/src/tasks.o
+ .debug_macro   0x00000000       0x97 ./Sources/FreeRTOS/src/tasks.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/timers.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/timers.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/timers.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/timers.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/timers.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/timers.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/timers.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/timers.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/timers.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/timers.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/timers.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/timers.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/timers.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/timers.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/timers.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/timers.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/timers.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/timers.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/timers.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/timers.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/timers.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/timers.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/timers.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/timers.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/src/timers.o
+ .text          0x00000000        0x0 ./Sources/FreeRTOS/src/timers.o
+ .data          0x00000000        0x0 ./Sources/FreeRTOS/src/timers.o
+ .bss           0x00000000        0x0 ./Sources/FreeRTOS/src/timers.o
+ .debug_info    0x00000000       0x72 ./Sources/FreeRTOS/src/timers.o
+ .debug_abbrev  0x00000000       0x27 ./Sources/FreeRTOS/src/timers.o
+ .debug_aranges
+                0x00000000       0x18 ./Sources/FreeRTOS/src/timers.o
+ .debug_macro   0x00000000      0x161 ./Sources/FreeRTOS/src/timers.o
+ .debug_macro   0x00000000      0x808 ./Sources/FreeRTOS/src/timers.o
+ .debug_macro   0x00000000       0x58 ./Sources/FreeRTOS/src/timers.o
+ .debug_macro   0x00000000       0x16 ./Sources/FreeRTOS/src/timers.o
+ .debug_macro   0x00000000       0x35 ./Sources/FreeRTOS/src/timers.o
+ .debug_macro   0x00000000       0xa3 ./Sources/FreeRTOS/src/timers.o
+ .debug_macro   0x00000000       0x16 ./Sources/FreeRTOS/src/timers.o
+ .debug_macro   0x00000000      0x10e ./Sources/FreeRTOS/src/timers.o
+ .debug_macro   0x00000000       0x7f ./Sources/FreeRTOS/src/timers.o
+ .debug_macro   0x00000000       0x4a ./Sources/FreeRTOS/src/timers.o
+ .debug_macro   0x00000000       0x52 ./Sources/FreeRTOS/src/timers.o
+ .debug_macro   0x00000000       0x16 ./Sources/FreeRTOS/src/timers.o
+ .debug_macro   0x00000000       0x43 ./Sources/FreeRTOS/src/timers.o
+ .debug_macro   0x00000000      0x180 ./Sources/FreeRTOS/src/timers.o
+ .debug_macro   0x00000000       0x22 ./Sources/FreeRTOS/src/timers.o
+ .debug_macro   0x00000000      0x212 ./Sources/FreeRTOS/src/timers.o
+ .debug_macro   0x00000000      0x20f ./Sources/FreeRTOS/src/timers.o
+ .debug_macro   0x00000000       0x40 ./Sources/FreeRTOS/src/timers.o
+ .debug_macro   0x00000000       0xd5 ./Sources/FreeRTOS/src/timers.o
+ .debug_macro   0x00000000       0x12 ./Sources/FreeRTOS/src/timers.o
+ .debug_macro   0x00000000       0x1f ./Sources/FreeRTOS/src/timers.o
+ .debug_macro   0x00000000       0x79 ./Sources/FreeRTOS/src/timers.o
+ .debug_macro   0x00000000       0x69 ./Sources/FreeRTOS/src/timers.o
+ .debug_macro   0x00000000      0x314 ./Sources/FreeRTOS/src/timers.o
+ .debug_macro   0x00000000       0xb0 ./Sources/FreeRTOS/src/timers.o
+ .debug_macro   0x00000000       0x97 ./Sources/FreeRTOS/src/timers.o
+ .debug_line    0x00000000      0x324 ./Sources/FreeRTOS/src/timers.o
+ .debug_str     0x00000000     0x8250 ./Sources/FreeRTOS/src/timers.o
+ .comment       0x00000000       0x71 ./Sources/FreeRTOS/src/timers.o
+ .ARM.attributes
+                0x00000000       0x32 ./Sources/FreeRTOS/src/timers.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/port/port.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/port/port.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/port/port.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/port/port.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/port/port.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/port/port.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/port/port.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/port/port.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/port/port.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/port/port.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/port/port.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/port/port.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/port/port.o
+ .group         0x00000000        0x8 ./Sources/FreeRTOS/port/port.o
+ .text          0x00000000        0x0 ./Sources/FreeRTOS/port/port.o
+ .data          0x00000000        0x0 ./Sources/FreeRTOS/port/port.o
+ .bss           0x00000000        0x0 ./Sources/FreeRTOS/port/port.o
+ .text.vPortStopTickTimer
+                0x00000000       0x14 ./Sources/FreeRTOS/port/port.o
+ .text.uxGetTickCounterValue
+                0x00000000       0x1c ./Sources/FreeRTOS/port/port.o
+ .debug_macro   0x00000000      0x808 ./Sources/FreeRTOS/port/port.o
+ .debug_macro   0x00000000      0x212 ./Sources/FreeRTOS/port/port.o
+ .debug_macro   0x00000000       0x16 ./Sources/FreeRTOS/port/port.o
+ .debug_macro   0x00000000       0x44 ./Sources/FreeRTOS/port/port.o
+ .debug_macro   0x00000000      0x209 ./Sources/FreeRTOS/port/port.o
+ .debug_macro   0x00000000      0x166 ./Sources/FreeRTOS/port/port.o
+ .debug_macro   0x00000000       0x40 ./Sources/FreeRTOS/port/port.o
+ .debug_macro   0x00000000       0x1f ./Sources/FreeRTOS/port/port.o
+ .debug_macro   0x00000000       0x79 ./Sources/FreeRTOS/port/port.o
+ .debug_macro   0x00000000       0x69 ./Sources/FreeRTOS/port/port.o
+ .debug_macro   0x00000000      0x314 ./Sources/FreeRTOS/port/port.o
+ .data          0x00000000        0x0 ./Sources/FreeRTOS/startup_MKL25Z4.o
+ .bss           0x00000000        0x0 ./Sources/FreeRTOS/startup_MKL25Z4.o
+ .group         0x00000000        0x8 ./Sources/drv_gpio.o
+ .group         0x00000000        0x8 ./Sources/drv_gpio.o
+ .group         0x00000000        0x8 ./Sources/drv_gpio.o
+ .group         0x00000000        0x8 ./Sources/drv_gpio.o
+ .group         0x00000000        0x8 ./Sources/drv_gpio.o
+ .group         0x00000000        0x8 ./Sources/drv_gpio.o
+ .group         0x00000000        0x8 ./Sources/drv_gpio.o
+ .group         0x00000000        0x8 ./Sources/drv_gpio.o
+ .group         0x00000000        0x8 ./Sources/drv_gpio.o
+ .group         0x00000000        0x8 ./Sources/drv_gpio.o
+ .group         0x00000000        0x8 ./Sources/drv_gpio.o
+ .group         0x00000000        0x8 ./Sources/drv_gpio.o
+ .text          0x00000000        0x0 ./Sources/drv_gpio.o
+ .data          0x00000000        0x0 ./Sources/drv_gpio.o
+ .bss           0x00000000        0x0 ./Sources/drv_gpio.o
+ .text.pinWrite
+                0x00000000       0xac ./Sources/drv_gpio.o
+ .rodata.pinWrite
+                0x00000000       0x40 ./Sources/drv_gpio.o
+ .debug_macro   0x00000000      0x808 ./Sources/drv_gpio.o
+ .debug_macro   0x00000000       0x16 ./Sources/drv_gpio.o
+ .debug_macro   0x00000000       0x44 ./Sources/drv_gpio.o
+ .debug_macro   0x00000000      0x209 ./Sources/drv_gpio.o
+ .group         0x00000000        0x8 ./Sources/drv_uart.o
+ .group         0x00000000        0x8 ./Sources/drv_uart.o
+ .group         0x00000000        0x8 ./Sources/drv_uart.o
+ .group         0x00000000        0x8 ./Sources/drv_uart.o
+ .group         0x00000000        0x8 ./Sources/drv_uart.o
+ .group         0x00000000        0x8 ./Sources/drv_uart.o
+ .group         0x00000000        0x8 ./Sources/drv_uart.o
+ .group         0x00000000        0x8 ./Sources/drv_uart.o
+ .group         0x00000000        0x8 ./Sources/drv_uart.o
+ .group         0x00000000        0x8 ./Sources/drv_uart.o
+ .group         0x00000000        0x8 ./Sources/drv_uart.o
+ .group         0x00000000        0x8 ./Sources/drv_uart.o
+ .text          0x00000000        0x0 ./Sources/drv_uart.o
+ .data          0x00000000        0x0 ./Sources/drv_uart.o
+ .bss           0x00000000        0x0 ./Sources/drv_uart.o
+ .rodata.UTB_UART_CR
+                0x00000000        0x1 ./Sources/drv_uart.o
+ .rodata.UTB_UART_LF
+                0x00000000        0x1 ./Sources/drv_uart.o
+ .text.UART0_Read
+                0x00000000       0x44 ./Sources/drv_uart.o
+ .text.UART0_Data_Available
+                0x00000000       0x40 ./Sources/drv_uart.o
+ .text.UART0_getch
+                0x00000000       0x14 ./Sources/drv_uart.o
+ .text.UART0_putch
+                0x00000000       0x3c ./Sources/drv_uart.o
+ .text.UART0_gets
+                0x00000000       0x84 ./Sources/drv_uart.o
+ .debug_macro   0x00000000      0x808 ./Sources/drv_uart.o
+ .debug_macro   0x00000000       0x16 ./Sources/drv_uart.o
+ .debug_macro   0x00000000       0x16 ./Sources/drv_uart.o
+ .debug_macro   0x00000000       0x44 ./Sources/drv_uart.o
+ .debug_macro   0x00000000      0x209 ./Sources/drv_uart.o
+ .debug_macro   0x00000000       0x3a ./Sources/drv_uart.o
+ .debug_macro   0x00000000       0x3a ./Sources/drv_uart.o
+ .debug_macro   0x00000000       0x26 ./Sources/drv_uart.o
+ .debug_macro   0x00000000      0x306 ./Sources/drv_uart.o
+ .debug_macro   0x00000000       0xb7 ./Sources/drv_uart.o
+ .debug_macro   0x00000000     0x839f ./Sources/drv_uart.o
+ .group         0x00000000        0x8 ./Sources/glcd.o
+ .group         0x00000000        0x8 ./Sources/glcd.o
+ .group         0x00000000        0x8 ./Sources/glcd.o
+ .group         0x00000000        0x8 ./Sources/glcd.o
+ .group         0x00000000        0x8 ./Sources/glcd.o
+ .group         0x00000000        0x8 ./Sources/glcd.o
+ .group         0x00000000        0x8 ./Sources/glcd.o
+ .group         0x00000000        0x8 ./Sources/glcd.o
+ .group         0x00000000        0x8 ./Sources/glcd.o
+ .group         0x00000000        0x8 ./Sources/glcd.o
+ .group         0x00000000        0x8 ./Sources/glcd.o
+ .text          0x00000000        0x0 ./Sources/glcd.o
+ .data          0x00000000        0x0 ./Sources/glcd.o
+ .bss           0x00000000        0x0 ./Sources/glcd.o
+ .text.DdramToLCD
+                0x00000000       0xc4 ./Sources/glcd.o
+ .text.Ddram_Set
+                0x00000000       0x1c ./Sources/glcd.o
+ .text.FillScreen
+                0x00000000       0x58 ./Sources/glcd.o
+ .text.Hline    0x00000000       0x7c ./Sources/glcd.o
+ .text.Rectangle
+                0x00000000       0xf0 ./Sources/glcd.o
+ .text.FullCircle
+                0x00000000       0x88 ./Sources/glcd.o
+ .text.font_vypis
+                0x00000000       0xb0 ./Sources/glcd.o
+ .text.BitMapPrint
+                0x00000000      0x118 ./Sources/glcd.o
+ .rodata        0x00000000       0x18 ./Sources/glcd.o
+ .text.Start_screen
+                0x00000000       0xc8 ./Sources/glcd.o
+ .debug_macro   0x00000000      0x808 ./Sources/glcd.o
+ .debug_macro   0x00000000       0x16 ./Sources/glcd.o
+ .debug_macro   0x00000000       0x16 ./Sources/glcd.o
+ .debug_macro   0x00000000       0x44 ./Sources/glcd.o
+ .debug_macro   0x00000000      0x209 ./Sources/glcd.o
+ .debug_macro   0x00000000       0x3a ./Sources/glcd.o
+ .debug_macro   0x00000000       0x3a ./Sources/glcd.o
+ .debug_macro   0x00000000       0x26 ./Sources/glcd.o
+ .debug_macro   0x00000000      0x306 ./Sources/glcd.o
+ .debug_macro   0x00000000       0xb7 ./Sources/glcd.o
+ .debug_macro   0x00000000     0x839f ./Sources/glcd.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .group         0x00000000        0x8 ./Sources/main.o
+ .text          0x00000000        0x0 ./Sources/main.o
+ .data          0x00000000        0x0 ./Sources/main.o
+ .bss           0x00000000        0x0 ./Sources/main.o
+ .bss.finishedWelcome
+                0x00000000        0x1 ./Sources/main.o
+ .debug_macro   0x00000000      0x808 ./Sources/main.o
+ .debug_macro   0x00000000       0x16 ./Sources/main.o
+ .debug_macro   0x00000000       0x16 ./Sources/main.o
+ .debug_macro   0x00000000       0x44 ./Sources/main.o
+ .debug_macro   0x00000000      0x209 ./Sources/main.o
+ .debug_macro   0x00000000       0x3a ./Sources/main.o
+ .debug_macro   0x00000000       0x3a ./Sources/main.o
+ .debug_macro   0x00000000       0x26 ./Sources/main.o
+ .debug_macro   0x00000000      0x306 ./Sources/main.o
+ .debug_macro   0x00000000       0xb7 ./Sources/main.o
+ .debug_macro   0x00000000     0x839f ./Sources/main.o
+ .debug_macro   0x00000000      0x166 ./Sources/main.o
+ .debug_macro   0x00000000      0x212 ./Sources/main.o
+ .debug_macro   0x00000000       0x40 ./Sources/main.o
+ .debug_macro   0x00000000       0xd5 ./Sources/main.o
+ .debug_macro   0x00000000       0x12 ./Sources/main.o
+ .debug_macro   0x00000000       0x1f ./Sources/main.o
+ .debug_macro   0x00000000       0x79 ./Sources/main.o
+ .debug_macro   0x00000000       0x69 ./Sources/main.o
+ .debug_macro   0x00000000      0x314 ./Sources/main.o
+ .debug_macro   0x00000000       0xb0 ./Sources/main.o
+ .debug_macro   0x00000000       0x16 ./Sources/main.o
+ .debug_macro   0x00000000       0x16 ./Sources/main.o
+ .debug_macro   0x00000000       0x58 ./Sources/main.o
+ .debug_macro   0x00000000       0x35 ./Sources/main.o
+ .debug_macro   0x00000000       0xa3 ./Sources/main.o
+ .debug_macro   0x00000000       0x16 ./Sources/main.o
+ .debug_macro   0x00000000       0x35 ./Sources/main.o
+ .debug_macro   0x00000000       0x52 ./Sources/main.o
+ .debug_macro   0x00000000       0x16 ./Sources/main.o
+ .debug_macro   0x00000000       0x43 ./Sources/main.o
+ .debug_macro   0x00000000      0x180 ./Sources/main.o
+ .debug_macro   0x00000000       0x22 ./Sources/main.o
+ .debug_macro   0x00000000      0x2a6 ./Sources/main.o
+ .debug_macro   0x00000000       0x10 ./Sources/main.o
+ .group         0x00000000        0x8 ./Project_Settings/Startup_Code/system_MKL25Z4.o
+ .group         0x00000000        0x8 ./Project_Settings/Startup_Code/system_MKL25Z4.o
+ .group         0x00000000        0x8 ./Project_Settings/Startup_Code/system_MKL25Z4.o
+ .group         0x00000000        0x8 ./Project_Settings/Startup_Code/system_MKL25Z4.o
+ .group         0x00000000        0x8 ./Project_Settings/Startup_Code/system_MKL25Z4.o
+ .group         0x00000000        0x8 ./Project_Settings/Startup_Code/system_MKL25Z4.o
+ .group         0x00000000        0x8 ./Project_Settings/Startup_Code/system_MKL25Z4.o
+ .group         0x00000000        0x8 ./Project_Settings/Startup_Code/system_MKL25Z4.o
+ .group         0x00000000        0x8 ./Project_Settings/Startup_Code/system_MKL25Z4.o
+ .group         0x00000000        0x8 ./Project_Settings/Startup_Code/system_MKL25Z4.o
+ .text          0x00000000        0x0 ./Project_Settings/Startup_Code/system_MKL25Z4.o
+ .data          0x00000000        0x0 ./Project_Settings/Startup_Code/system_MKL25Z4.o
+ .bss           0x00000000        0x0 ./Project_Settings/Startup_Code/system_MKL25Z4.o
+ .data.SystemCoreClock
+                0x00000000        0x4 ./Project_Settings/Startup_Code/system_MKL25Z4.o
+ .text.SystemCoreClockUpdate
+                0x00000000      0x23c ./Project_Settings/Startup_Code/system_MKL25Z4.o
+ .debug_macro   0x00000000      0x808 ./Project_Settings/Startup_Code/system_MKL25Z4.o
+ .debug_macro   0x00000000       0x16 ./Project_Settings/Startup_Code/system_MKL25Z4.o
+ .debug_macro   0x00000000       0x44 ./Project_Settings/Startup_Code/system_MKL25Z4.o
+ .debug_macro   0x00000000      0x209 ./Project_Settings/Startup_Code/system_MKL25Z4.o
+ .debug_macro   0x00000000       0x3a ./Project_Settings/Startup_Code/system_MKL25Z4.o
+ .debug_macro   0x00000000       0x26 ./Project_Settings/Startup_Code/system_MKL25Z4.o
+ .debug_macro   0x00000000      0x306 ./Project_Settings/Startup_Code/system_MKL25Z4.o
+ .debug_macro   0x00000000       0xb7 ./Project_Settings/Startup_Code/system_MKL25Z4.o
+ .debug_macro   0x00000000     0x839f ./Project_Settings/Startup_Code/system_MKL25Z4.o
+ .data          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m\libgcc.a(_udivsi3.o)
+ .bss           0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m\libgcc.a(_udivsi3.o)
+ .data          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m\libgcc.a(_dvmd_tls.o)
+ .bss           0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m\libgcc.a(_dvmd_tls.o)
+ .text          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-exit.o)
+ .data          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-exit.o)
+ .bss           0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-exit.o)
+ .text          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-impure.o)
+ .data          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-impure.o)
+ .bss           0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-impure.o)
+ .text          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-init.o)
+ .data          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-init.o)
+ .bss           0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-init.o)
+ .text          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-memcpy-stub.o)
+ .data          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-memcpy-stub.o)
+ .bss           0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-memcpy-stub.o)
+ .text          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-memset.o)
+ .data          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-memset.o)
+ .bss           0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-memset.o)
+ .text          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-rand.o)
+ .data          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-rand.o)
+ .bss           0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-rand.o)
+ .text          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-sprintf.o)
+ .data          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-sprintf.o)
+ .bss           0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-sprintf.o)
+ .text._sprintf_r
+                0x00000000       0x40 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-sprintf.o)
+ .text          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-svfprintf.o)
+ .data          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-svfprintf.o)
+ .bss           0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-svfprintf.o)
+ .text.__ssprint_r
+                0x00000000      0x114 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-svfprintf.o)
+ .text          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-vfprintf_i.o)
+ .data          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-vfprintf_i.o)
+ .bss           0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-vfprintf_i.o)
+ .text          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-malloc.o)
+ .data          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-malloc.o)
+ .bss           0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-malloc.o)
+ .text.free     0x00000000       0x14 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-malloc.o)
+ .text          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-memchr-stub.o)
+ .data          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-memchr-stub.o)
+ .bss           0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-memchr-stub.o)
+ .text          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-memmove.o)
+ .data          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-memmove.o)
+ .bss           0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-memmove.o)
+ .text          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-nano-freer.o)
+ .data          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-nano-freer.o)
+ .bss           0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-nano-freer.o)
+ .text          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-nano-mallocr.o)
+ .data          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-nano-mallocr.o)
+ .bss           0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-nano-mallocr.o)
+ .text          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-nano-reallocr.o)
+ .data          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-nano-reallocr.o)
+ .bss           0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-nano-reallocr.o)
+ .text          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-sbrkr.o)
+ .data          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-sbrkr.o)
+ .bss           0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-sbrkr.o)
+ .text          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-strlen.o)
+ .data          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-strlen.o)
+ .bss           0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-strlen.o)
+ .text          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-nano-msizer.o)
+ .data          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-nano-msizer.o)
+ .bss           0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-nano-msizer.o)
+ .text          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-reent.o)
+ .data          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-reent.o)
+ .bss           0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-reent.o)
+ .text.cleanup_glue
+                0x00000000       0x1a c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-reent.o)
+ .text._reclaim_reent
+                0x00000000       0xcc c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-reent.o)
+ .data          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m\libgcc.a(_muldi3.o)
+ .bss           0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m\libgcc.a(_muldi3.o)
+ .text          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libnosys.a(sbrk.o)
+ .data          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libnosys.a(sbrk.o)
+ .bss           0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libnosys.a(sbrk.o)
+ .text          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libnosys.a(_exit.o)
+ .data          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libnosys.a(_exit.o)
+ .bss           0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libnosys.a(_exit.o)
+ .text          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m/crtend.o
+ .data          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m/crtend.o
+ .bss           0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m/crtend.o
+ .eh_frame      0x00000000        0x4 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m/crtend.o
+ .text          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m/crtn.o
+ .data          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m/crtn.o
+ .bss           0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m/crtn.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+m_interrupts     0x00000000         0x00000100         xr
+m_flash_config   0x00000400         0x00000010         xr
+m_text           0x00000410         0x0001fbf0         xr
+m_data           0x1ffff000         0x00004000         rw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m/crti.o
+LOAD c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m/crtbegin.o
+LOAD c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m/crt0.o
+LOAD ./Sources/FreeRTOS/src/croutine.o
+LOAD ./Sources/FreeRTOS/src/event_groups.o
+LOAD ./Sources/FreeRTOS/src/heap_1.o
+LOAD ./Sources/FreeRTOS/src/heap_2.o
+LOAD ./Sources/FreeRTOS/src/heap_3.o
+LOAD ./Sources/FreeRTOS/src/heap_4.o
+LOAD ./Sources/FreeRTOS/src/list.o
+LOAD ./Sources/FreeRTOS/src/queue.o
+LOAD ./Sources/FreeRTOS/src/tasks.o
+LOAD ./Sources/FreeRTOS/src/timers.o
+LOAD ./Sources/FreeRTOS/port/port.o
+LOAD ./Sources/FreeRTOS/startup_MKL25Z4.o
+LOAD ./Sources/drv_gpio.o
+LOAD ./Sources/drv_uart.o
+LOAD ./Sources/glcd.o
+LOAD ./Sources/main.o
+LOAD ./Project_Settings/Startup_Code/system_MKL25Z4.o
+LOAD c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libstdc++_s.a
+LOAD c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libm.a
+START GROUP
+LOAD c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m\libgcc.a
+LOAD c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a
+LOAD c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libc_s.a
+END GROUP
+START GROUP
+LOAD c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m\libgcc.a
+LOAD c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libc_s.a
+LOAD c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libnosys.a
+END GROUP
+START GROUP
+LOAD c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m\libgcc.a
+LOAD c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libc_s.a
+LOAD c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libnosys.a
+END GROUP
+LOAD c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m/crtend.o
+LOAD c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m/crtn.o
+                0x00000400                HEAP_SIZE = DEFINED (__heap_size__)?__heap_size__:0x400
+                0x00000400                STACK_SIZE = DEFINED (__stack_size__)?__stack_size__:0x400
+
+.interrupts     0x00000000       0xc0
+                0x00000000                __VECTOR_TABLE = .
+                0x00000000                . = ALIGN (0x4)
+ *(.isr_vector)
+ .isr_vector    0x00000000       0xc0 ./Sources/FreeRTOS/startup_MKL25Z4.o
+                0x00000000                __isr_vector
+                0x000000c0                . = ALIGN (0x4)
+
+.flash_config   0x00000400       0x10
+                0x00000400                . = ALIGN (0x4)
+ *(.FlashConfig)
+ .FlashConfig   0x00000400       0x10 ./Sources/FreeRTOS/startup_MKL25Z4.o
+                0x00000410                . = ALIGN (0x4)
+
+.text           0x00000410     0x4168
+                0x00000410                . = ALIGN (0x4)
+ *(.text)
+ .text          0x00000410       0x60 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m/crtbegin.o
+ .text          0x00000470       0x78 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m/crt0.o
+                0x00000470                _start
+                0x00000470                _mainCRTStartup
+ .text          0x000004e8       0x34 ./Sources/FreeRTOS/startup_MKL25Z4.o
+                0x000004e8                Reset_Handler
+                0x00000514                HardFault_Handler
+                0x00000514                SysTick_Handler
+                0x00000514                PendSV_Handler
+                0x00000514                NMI_Handler
+                0x00000514                I2C1_IRQHandler
+                0x00000514                UART1_IRQHandler
+                0x00000514                DMA2_IRQHandler
+                0x00000514                TPM0_IRQHandler
+                0x00000514                LLWU_IRQHandler
+                0x00000514                TSI0_IRQHandler
+                0x00000514                UART0_IRQHandler
+                0x00000514                ADC0_IRQHandler
+                0x00000514                Reserved39_IRQHandler
+                0x00000514                SPI1_IRQHandler
+                0x00000514                DefaultISR
+                0x00000514                PORTD_IRQHandler
+                0x00000514                TPM2_IRQHandler
+                0x00000514                RTC_IRQHandler
+                0x00000514                I2C0_IRQHandler
+                0x00000514                RTC_Seconds_IRQHandler
+                0x00000514                MCG_IRQHandler
+                0x00000514                UART2_IRQHandler
+                0x00000514                Reserved20_IRQHandler
+                0x00000514                USB0_IRQHandler
+                0x00000514                PIT_IRQHandler
+                0x00000514                SVC_Handler
+                0x00000514                DMA3_IRQHandler
+                0x00000514                DMA0_IRQHandler
+                0x00000514                DAC0_IRQHandler
+                0x00000514                Reserved45_IRQHandler
+                0x00000514                TPM1_IRQHandler
+                0x00000514                LVD_LVW_IRQHandler
+                0x00000514                SPI0_IRQHandler
+                0x00000514                PORTA_IRQHandler
+                0x00000514                FTFA_IRQHandler
+                0x00000514                LPTMR0_IRQHandler
+                0x00000514                CMP0_IRQHandler
+                0x00000514                DMA1_IRQHandler
+ .text          0x0000051c       0x9c c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m\libgcc.a(_udivsi3.o)
+                0x0000051c                __aeabi_uidiv
+                0x0000051c                __udivsi3
+                0x000005a4                __aeabi_uidivmod
+ .text          0x000005b8        0x4 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m\libgcc.a(_dvmd_tls.o)
+                0x000005b8                __aeabi_idiv0
+                0x000005b8                __aeabi_ldiv0
+ .text          0x000005bc       0x44 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m\libgcc.a(_muldi3.o)
+                0x000005bc                __muldi3
+                0x000005bc                __aeabi_lmul
+ *(.text*)
+ .text.pvPortMalloc
+                0x00000600      0x118 ./Sources/FreeRTOS/src/heap_2.o
+                0x00000600                pvPortMalloc
+ .text.vPortFree
+                0x00000718       0x70 ./Sources/FreeRTOS/src/heap_2.o
+                0x00000718                vPortFree
+ .text.prvHeapInit
+                0x00000788       0x4c ./Sources/FreeRTOS/src/heap_2.o
+ .text.vListInitialise
+                0x000007d4       0x3c ./Sources/FreeRTOS/src/list.o
+                0x000007d4                vListInitialise
+ .text.vListInitialiseItem
+                0x00000810       0x14 ./Sources/FreeRTOS/src/list.o
+                0x00000810                vListInitialiseItem
+ .text.vListInsertEnd
+                0x00000824       0x44 ./Sources/FreeRTOS/src/list.o
+                0x00000824                vListInsertEnd
+ .text.vListInsert
+                0x00000868       0x6c ./Sources/FreeRTOS/src/list.o
+                0x00000868                vListInsert
+ .text.uxListRemove
+                0x000008d4       0x50 ./Sources/FreeRTOS/src/list.o
+                0x000008d4                uxListRemove
+ .text.xQueueCreateMutex
+                0x00000924       0x8c ./Sources/FreeRTOS/src/queue.o
+                0x00000924                xQueueCreateMutex
+ .text.xQueueGenericSend
+                0x000009b0      0x180 ./Sources/FreeRTOS/src/queue.o
+                0x000009b0                xQueueGenericSend
+ .text.xQueueGenericReceive
+                0x00000b30      0x1bc ./Sources/FreeRTOS/src/queue.o
+                0x00000b30                xQueueGenericReceive
+ .text.prvCopyDataToQueue
+                0x00000cec       0xd4 ./Sources/FreeRTOS/src/queue.o
+ .text.prvCopyDataFromQueue
+                0x00000dc0       0x50 ./Sources/FreeRTOS/src/queue.o
+ .text.prvUnlockQueue
+                0x00000e10       0x98 ./Sources/FreeRTOS/src/queue.o
+ .text.prvIsQueueEmpty
+                0x00000ea8       0x2c ./Sources/FreeRTOS/src/queue.o
+ .text.prvIsQueueFull
+                0x00000ed4       0x30 ./Sources/FreeRTOS/src/queue.o
+ .text.xTaskGenericCreate
+                0x00000f04      0x16c ./Sources/FreeRTOS/src/tasks.o
+                0x00000f04                xTaskGenericCreate
+ .text.vTaskDelay
+                0x00001070       0x64 ./Sources/FreeRTOS/src/tasks.o
+                0x00001070                vTaskDelay
+ .text.vTaskStartScheduler
+                0x000010d4       0x64 ./Sources/FreeRTOS/src/tasks.o
+                0x000010d4                vTaskStartScheduler
+ .text.vTaskSuspendAll
+                0x00001138       0x18 ./Sources/FreeRTOS/src/tasks.o
+                0x00001138                vTaskSuspendAll
+ .text.xTaskResumeAll
+                0x00001150      0x108 ./Sources/FreeRTOS/src/tasks.o
+                0x00001150                xTaskResumeAll
+ .text.xTaskGetTickCount
+                0x00001258       0x24 ./Sources/FreeRTOS/src/tasks.o
+                0x00001258                xTaskGetTickCount
+ .text.xTaskIncrementTick
+                0x0000127c      0x16c ./Sources/FreeRTOS/src/tasks.o
+                0x0000127c                xTaskIncrementTick
+ .text.vTaskSwitchContext
+                0x000013e8       0xa0 ./Sources/FreeRTOS/src/tasks.o
+                0x000013e8                vTaskSwitchContext
+ .text.vTaskPlaceOnEventList
+                0x00001488       0x6c ./Sources/FreeRTOS/src/tasks.o
+                0x00001488                vTaskPlaceOnEventList
+ .text.xTaskRemoveFromEventList
+                0x000014f4       0xb8 ./Sources/FreeRTOS/src/tasks.o
+                0x000014f4                xTaskRemoveFromEventList
+ .text.vTaskSetTimeOutState
+                0x000015ac       0x30 ./Sources/FreeRTOS/src/tasks.o
+                0x000015ac                vTaskSetTimeOutState
+ .text.xTaskCheckForTimeOut
+                0x000015dc       0x9c ./Sources/FreeRTOS/src/tasks.o
+                0x000015dc                xTaskCheckForTimeOut
+ .text.vTaskMissedYield
+                0x00001678       0x14 ./Sources/FreeRTOS/src/tasks.o
+                0x00001678                vTaskMissedYield
+ .text.prvIdleTask
+                0x0000168c       0x20 ./Sources/FreeRTOS/src/tasks.o
+ .text.prvInitialiseTCBVariables
+                0x000016ac       0x90 ./Sources/FreeRTOS/src/tasks.o
+ .text.prvInitialiseTaskLists
+                0x0000173c       0x7c ./Sources/FreeRTOS/src/tasks.o
+ .text.prvCheckTasksWaitingTermination
+                0x000017b8        0x8 ./Sources/FreeRTOS/src/tasks.o
+ .text.prvAddCurrentTaskToDelayedList
+                0x000017c0       0x6c ./Sources/FreeRTOS/src/tasks.o
+ .text.prvAllocateTCBAndStack
+                0x0000182c       0x70 ./Sources/FreeRTOS/src/tasks.o
+ .text.prvResetNextTaskUnblockTime
+                0x0000189c       0x44 ./Sources/FreeRTOS/src/tasks.o
+ .text.xTaskGetCurrentTaskHandle
+                0x000018e0       0x1c ./Sources/FreeRTOS/src/tasks.o
+                0x000018e0                xTaskGetCurrentTaskHandle
+ .text.xTaskGetSchedulerState
+                0x000018fc       0x38 ./Sources/FreeRTOS/src/tasks.o
+                0x000018fc                xTaskGetSchedulerState
+ .text.vTaskPriorityInherit
+                0x00001934       0xbc ./Sources/FreeRTOS/src/tasks.o
+                0x00001934                vTaskPriorityInherit
+ .text.vTaskPriorityDisinherit
+                0x000019f0       0x84 ./Sources/FreeRTOS/src/tasks.o
+                0x000019f0                vTaskPriorityDisinherit
+ .text.pxPortInitialiseStack
+                0x00001a74       0x50 ./Sources/FreeRTOS/port/port.o
+                0x00001a74                pxPortInitialiseStack
+ .text.vPortInitTickTimer
+                0x00001ac4       0x3c ./Sources/FreeRTOS/port/port.o
+                0x00001ac4                vPortInitTickTimer
+ .text.vPortStartTickTimer
+                0x00001b00       0x14 ./Sources/FreeRTOS/port/port.o
+                0x00001b00                vPortStartTickTimer
+ .text.xPortStartScheduler
+                0x00001b14       0x34 ./Sources/FreeRTOS/port/port.o
+                0x00001b14                xPortStartScheduler
+ .text.vPortEnterCritical
+                0x00001b48       0x20 ./Sources/FreeRTOS/port/port.o
+                0x00001b48                vPortEnterCritical
+ .text.vPortExitCritical
+                0x00001b68       0x20 ./Sources/FreeRTOS/port/port.o
+                0x00001b68                vPortExitCritical
+ .text.vPortYieldFromISR
+                0x00001b88       0x1c ./Sources/FreeRTOS/port/port.o
+                0x00001b88                vPortYieldFromISR
+ .text.vPortTickHandler
+                0x00001ba4       0x1c ./Sources/FreeRTOS/port/port.o
+                0x00001ba4                vPortTickHandler
+ .text.vPortStartFirstTask
+                0x00001bc0       0x1c ./Sources/FreeRTOS/port/port.o
+                0x00001bc0                vPortStartFirstTask
+ .text.vPortSVCHandler
+                0x00001bdc       0x28 ./Sources/FreeRTOS/port/port.o
+                0x00001bdc                vPortSVCHandler
+ .text.vPortPendSVHandler
+                0x00001c04       0x44 ./Sources/FreeRTOS/port/port.o
+                0x00001c04                vPortPendSVHandler
+ .text.GPIO_Initialize
+                0x00001c48       0x30 ./Sources/drv_gpio.o
+                0x00001c48                GPIO_Initialize
+ .text.pinMode  0x00001c78       0x84 ./Sources/drv_gpio.o
+                0x00001c78                pinMode
+ .text.pinRead  0x00001cfc       0x94 ./Sources/drv_gpio.o
+                0x00001cfc                pinRead
+ .text.f_GPIO_set_pin_mode
+                0x00001d90       0xb0 ./Sources/drv_gpio.o
+ .text.UART0_Initialize
+                0x00001e40       0xac ./Sources/drv_uart.o
+                0x00001e40                UART0_Initialize
+ .text.UART0_Write
+                0x00001eec       0x30 ./Sources/drv_uart.o
+                0x00001eec                UART0_Write
+ .text.UART0_puts
+                0x00001f1c       0x4c ./Sources/drv_uart.o
+                0x00001f1c                UART0_puts
+ .text.f_UART0_SetBaudrate
+                0x00001f68       0xb4 ./Sources/drv_uart.o
+ .text.Ddram_WriteByte
+                0x0000201c       0x78 ./Sources/glcd.o
+                0x0000201c                Ddram_WriteByte
+ .text.abs      0x00002094       0x18 ./Sources/glcd.o
+                0x00002094                abs
+ .text.Ddram_Clear
+                0x000020ac       0x1c ./Sources/glcd.o
+                0x000020ac                Ddram_Clear
+ .text.Ddram_Write
+                0x000020c8       0xc0 ./Sources/glcd.o
+                0x000020c8                Ddram_Write
+ .text.Ddram_Read
+                0x00002188       0x2c ./Sources/glcd.o
+                0x00002188                Ddram_Read
+ .text.GlcdInit
+                0x000021b4       0x64 ./Sources/glcd.o
+                0x000021b4                GlcdInit
+ .text.SetColor
+                0x00002218       0x38 ./Sources/glcd.o
+                0x00002218                SetColor
+ .text.ClearScreen
+                0x00002250       0x58 ./Sources/glcd.o
+                0x00002250                ClearScreen
+ .text.SetPosition
+                0x000022a8      0x100 ./Sources/glcd.o
+                0x000022a8                SetPosition
+ .text.SetPixel
+                0x000023a8       0x58 ./Sources/glcd.o
+                0x000023a8                SetPixel
+ .text.Line     0x00002400      0x1b8 ./Sources/glcd.o
+                0x00002400                Line
+ .text.Vline    0x000025b8       0x7c ./Sources/glcd.o
+                0x000025b8                Vline
+ .text.FullRectangle
+                0x00002634       0x74 ./Sources/glcd.o
+                0x00002634                FullRectangle
+ .text.Circle   0x000026a8       0xb0 ./Sources/glcd.o
+                0x000026a8                Circle
+ .text.circle_points
+                0x00002758      0x124 ./Sources/glcd.o
+                0x00002758                circle_points
+ .text.Glcd_WriteCommand
+                0x0000287c       0x48 ./Sources/glcd.o
+                0x0000287c                Glcd_WriteCommand
+ .text.Glcd_WriteData
+                0x000028c4       0x6c ./Sources/glcd.o
+                0x000028c4                Glcd_WriteData
+ .text.Glcd_EnableControler
+                0x00002930       0x38 ./Sources/glcd.o
+                0x00002930                Glcd_EnableControler
+ .text.Glcd_DisableControler
+                0x00002968       0x38 ./Sources/glcd.o
+                0x00002968                Glcd_DisableControler
+ .text.Glcd_RS_H
+                0x000029a0       0x14 ./Sources/glcd.o
+                0x000029a0                Glcd_RS_H
+ .text.Glcd_RS_L
+                0x000029b4       0x14 ./Sources/glcd.o
+                0x000029b4                Glcd_RS_L
+ .text.Glcd_Enable_H
+                0x000029c8       0x14 ./Sources/glcd.o
+                0x000029c8                Glcd_Enable_H
+ .text.Glcd_Enable_L
+                0x000029dc       0x14 ./Sources/glcd.o
+                0x000029dc                Glcd_Enable_L
+ .text.Pin_Init
+                0x000029f0      0x150 ./Sources/glcd.o
+                0x000029f0                Pin_Init
+ .text.Wait_Nop
+                0x00002b40       0x30 ./Sources/glcd.o
+                0x00002b40                Wait_Nop
+ .text.SR_WriteData
+                0x00002b70       0x9c ./Sources/glcd.o
+                0x00002b70                SR_WriteData
+ .text.ReadByteFromRom
+                0x00002c0c       0x18 ./Sources/glcd.o
+                0x00002c0c                ReadByteFromRom
+ .text.WriteChar
+                0x00002c24      0x15c ./Sources/glcd.o
+                0x00002c24                WriteChar
+ .text.Flush    0x00002d80       0xb0 ./Sources/glcd.o
+                0x00002d80                Flush
+ .text.CursorMove
+                0x00002e30       0x30 ./Sources/glcd.o
+                0x00002e30                CursorMove
+ .text.WriteString
+                0x00002e60       0x48 ./Sources/glcd.o
+                0x00002e60                WriteString
+ .text.main     0x00002ea8      0x144 ./Sources/main.o
+                0x00002ea8                main
+ .text.TaskLeftPaddle
+                0x00002fec       0xe0 ./Sources/main.o
+                0x00002fec                TaskLeftPaddle
+ .text.TaskRightPaddle
+                0x000030cc       0xe0 ./Sources/main.o
+                0x000030cc                TaskRightPaddle
+ .text.TaskBall
+                0x000031ac      0x24c ./Sources/main.o
+                0x000031ac                TaskBall
+ .text.ResetGame
+                0x000033f8      0x120 ./Sources/main.o
+                0x000033f8                ResetGame
+ .text.drawField
+                0x00003518       0x48 ./Sources/main.o
+                0x00003518                drawField
+ .text.drawBall
+                0x00003560       0x5c ./Sources/main.o
+                0x00003560                drawBall
+ .text.drawPaddle
+                0x000035bc       0x58 ./Sources/main.o
+                0x000035bc                drawPaddle
+ .text.switch1_readw
+                0x00003614       0x34 ./Sources/main.o
+                0x00003614                switch1_readw
+ .text.switch2_readw
+                0x00003648       0x34 ./Sources/main.o
+                0x00003648                switch2_readw
+ .text.switch3_readw
+                0x0000367c       0x34 ./Sources/main.o
+                0x0000367c                switch3_readw
+ .text.switch4_readw
+                0x000036b0       0x34 ./Sources/main.o
+                0x000036b0                switch4_readw
+ .text.delay_debounce
+                0x000036e4       0x20 ./Sources/main.o
+                0x000036e4                delay_debounce
+ .text.SystemInit
+                0x00003704      0x178 ./Project_Settings/Startup_Code/system_MKL25Z4.o
+                0x00003704                SystemInit
+ .text.exit     0x0000387c       0x2c c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-exit.o)
+                0x0000387c                exit
+ .text.__libc_init_array
+                0x000038a8       0x4c c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-init.o)
+                0x000038a8                __libc_init_array
+ .text.memcpy   0x000038f4       0x12 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-memcpy-stub.o)
+                0x000038f4                memcpy
+ .text.memset   0x00003906       0x10 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-memset.o)
+                0x00003906                memset
+ *fill*         0x00003916        0x2 
+ .text.srand    0x00003918       0x5c c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-rand.o)
+                0x00003918                srand
+ *fill*         0x00003974        0x4 
+ .text.rand     0x00003978       0x78 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-rand.o)
+                0x00003978                rand
+ .text.sprintf  0x000039f0       0x44 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-sprintf.o)
+                0x000039f0                siprintf
+                0x000039f0                sprintf
+ .text.__ssputs_r
+                0x00003a34       0xc0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-svfprintf.o)
+                0x00003a34                __ssputs_r
+ .text._svfprintf_r
+                0x00003af4      0x1e0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-svfprintf.o)
+                0x00003af4                _svfiprintf_r
+                0x00003af4                _svfprintf_r
+ .text._printf_common
+                0x00003cd4       0xe8 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-vfprintf_i.o)
+                0x00003cd4                _printf_common
+ .text._printf_i
+                0x00003dbc      0x22c c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-vfprintf_i.o)
+                0x00003dbc                _printf_i
+ .text.malloc   0x00003fe8       0x14 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-malloc.o)
+                0x00003fe8                malloc
+ .text.memchr   0x00003ffc       0x16 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-memchr-stub.o)
+                0x00003ffc                memchr
+ .text.memmove  0x00004012       0x32 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-memmove.o)
+                0x00004012                memmove
+ .text._free_r  0x00004044       0x90 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-nano-freer.o)
+                0x00004044                _free_r
+ .text._malloc_r
+                0x000040d4       0xa8 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-nano-mallocr.o)
+                0x000040d4                _malloc_r
+ .text._realloc_r
+                0x0000417c       0x4c c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-nano-reallocr.o)
+                0x0000417c                _realloc_r
+ .text._sbrk_r  0x000041c8       0x24 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-sbrkr.o)
+                0x000041c8                _sbrk_r
+ .text.strlen   0x000041ec        0xe c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-strlen.o)
+                0x000041ec                strlen
+ .text._malloc_usable_size_r
+                0x000041fa       0x12 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-nano-msizer.o)
+                0x000041fa                _malloc_usable_size_r
+ .text._sbrk    0x0000420c       0x34 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libnosys.a(sbrk.o)
+                0x0000420c                _sbrk
+ .text._exit    0x00004240        0x4 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libnosys.a(_exit.o)
+                0x00004240                _exit
+ *(.rodata)
+ .rodata        0x00004244        0x8 ./Sources/FreeRTOS/src/tasks.o
+ .rodata        0x0000424c       0x78 ./Sources/main.o
+ *(.rodata*)
+ .rodata.pinMode
+                0x000042c4       0x40 ./Sources/drv_gpio.o
+ .rodata.pinRead
+                0x00004304       0x40 ./Sources/drv_gpio.o
+ .rodata.font   0x00004344      0x1e0 ./Sources/glcd.o
+                0x00004344                font
+ .rodata.str1.1
+                0x00004524        0x2 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-impure.o)
+ *fill*         0x00004526        0x2 
+ .rodata._global_impure_ptr
+                0x00004528        0x4 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-impure.o)
+                0x00004528                _global_impure_ptr
+ .rodata.str1.1
+                0x0000452c       0x11 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-svfprintf.o)
+ .rodata.str1.1
+                0x0000453d       0x22 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-vfprintf_i.o)
+ *(.glue_7)
+ .glue_7        0x00000000        0x0 linker stubs
+ *(.glue_7t)
+ .glue_7t       0x00000000        0x0 linker stubs
+ *(.eh_frame)
+ *fill*         0x0000455f        0x1 
+ .eh_frame      0x00004560        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m/crtbegin.o
+ *(.init)
+ .init          0x00004560        0x4 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m/crti.o
+                0x00004560                _init
+ .init          0x00004564        0x8 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m/crtn.o
+ *(.fini)
+ .fini          0x0000456c        0x4 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m/crti.o
+                0x0000456c                _fini
+ .fini          0x00004570        0x8 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m/crtn.o
+                0x00004578                . = ALIGN (0x4)
+
+.vfp11_veneer   0x00004578        0x0
+ .vfp11_veneer  0x00000000        0x0 linker stubs
+
+.v4_bx          0x00004578        0x0
+ .v4_bx         0x00000000        0x0 linker stubs
+
+.iplt           0x00004578        0x0
+ .iplt          0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m/crtbegin.o
+
+.ARM.extab
+ *(.ARM.extab* .gnu.linkonce.armextab.*)
+
+.ARM            0x00004578        0x8
+                0x00004578                __exidx_start = .
+ *(.ARM.exidx*)
+ .ARM.exidx     0x00004578        0x8 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m/crt0.o
+                0x00004580                __exidx_end = .
+
+.rel.dyn        0x00004580        0x0
+ .rel.iplt      0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m/crtbegin.o
+
+.ctors          0x00004580        0x0
+                0x00004580                __CTOR_LIST__ = .
+ *crtbegin.o(.ctors)
+ *crtbegin?.o(.ctors)
+ *(EXCLUDE_FILE(*crtend.o *crtend?.o) .ctors)
+ *(SORT(.ctors.*))
+ *(.ctors)
+                0x00004580                __CTOR_END__ = .
+
+.dtors          0x00004580        0x0
+                0x00004580                __DTOR_LIST__ = .
+ *crtbegin.o(.dtors)
+ *crtbegin?.o(.dtors)
+ *(EXCLUDE_FILE(*crtend.o *crtend?.o) .dtors)
+ *(SORT(.dtors.*))
+ *(.dtors)
+                0x00004580                __DTOR_END__ = .
+
+.preinit_array  0x00004580        0x0
+                0x00004580                PROVIDE (__preinit_array_start, .)
+ *(.preinit_array*)
+                0x00004580                PROVIDE (__preinit_array_end, .)
+
+.init_array     0x00004580        0x4
+                0x00004580                PROVIDE (__init_array_start, .)
+ *(SORT(.init_array.*))
+ *(.init_array*)
+ .init_array    0x00004580        0x4 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m/crtbegin.o
+                0x00004584                PROVIDE (__init_array_end, .)
+
+.fini_array     0x00004584        0x4
+                0x00004584                PROVIDE (__fini_array_start, .)
+ *(SORT(.fini_array.*))
+ *(.fini_array*)
+ .fini_array    0x00004584        0x4 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m/crtbegin.o
+                0x00004588                PROVIDE (__fini_array_end, .)
+                0x00004588                __etext = .
+                0x00004588                __DATA_ROM = .
+
+.mtb            0x1ffff000        0x0
+                0x1ffff000                . = ALIGN (0x8)
+                0x1ffff000                _mtb_start = .
+ *(.mtb_buf)
+                0x1ffff000                . = ALIGN (0x8)
+                0x1ffff000                _mtb_end = .
+
+.data           0x1ffff000       0x90 load address 0x00004588
+                0x1ffff000                . = ALIGN (0x4)
+                0x1ffff000                __DATA_RAM = .
+                0x1ffff000                __data_start__ = .
+ *(.data)
+ *(.data*)
+ .data.xFreeBytesRemaining
+                0x1ffff000        0x4 ./Sources/FreeRTOS/src/heap_2.o
+ .data.xNextTaskUnblockTime
+                0x1ffff004        0x4 ./Sources/FreeRTOS/src/tasks.o
+ .data.uxCriticalNesting
+                0x1ffff008        0x4 ./Sources/FreeRTOS/port/port.o
+ .data.BALL_X   0x1ffff00c        0x4 ./Sources/main.o
+                0x1ffff00c                BALL_X
+ .data.BALL_Y   0x1ffff010        0x4 ./Sources/main.o
+                0x1ffff010                BALL_Y
+ .data.LEFT_PADDLE
+                0x1ffff014        0x4 ./Sources/main.o
+                0x1ffff014                LEFT_PADDLE
+ .data.RIGHT_PADDLE
+                0x1ffff018        0x4 ./Sources/main.o
+                0x1ffff018                RIGHT_PADDLE
+ .data.BALL_SPEED_X
+                0x1ffff01c        0x4 ./Sources/main.o
+                0x1ffff01c                BALL_SPEED_X
+ .data.BALL_SPEED_Y
+                0x1ffff020        0x4 ./Sources/main.o
+                0x1ffff020                BALL_SPEED_Y
+ .data.game     0x1ffff024        0x1 ./Sources/main.o
+                0x1ffff024                game
+ *fill*         0x1ffff025        0x3 
+ .data.impure_data
+                0x1ffff028       0x60 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-impure.o)
+ .data._impure_ptr
+                0x1ffff088        0x4 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-impure.o)
+                0x1ffff088                _impure_ptr
+ *(.jcr*)
+ .jcr           0x1ffff08c        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m/crtbegin.o
+ .jcr           0x1ffff08c        0x4 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m/crtend.o
+                0x1ffff090                . = ALIGN (0x4)
+                0x1ffff090                __data_end__ = .
+                0x00004618                __DATA_END = (__DATA_ROM + (__data_end__ - __data_start__))
+
+.igot.plt       0x1ffff090        0x0 load address 0x00004618
+ .igot.plt      0x00000000        0x0 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m/crtbegin.o
+
+.bss            0x1ffff090     0x2504 load address 0x00004618
+                0x1ffff090                . = ALIGN (0x4)
+                0x1ffff090                __START_BSS = .
+                0x1ffff090                __bss_start__ = .
+ *(.bss)
+ .bss           0x1ffff090       0x1c c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m/crtbegin.o
+ *(.bss*)
+ .bss.ucHeap    0x1ffff0ac     0x1f9c ./Sources/FreeRTOS/src/heap_2.o
+ .bss.xStart    0x20001048        0x8 ./Sources/FreeRTOS/src/heap_2.o
+ .bss.xEnd      0x20001050        0x8 ./Sources/FreeRTOS/src/heap_2.o
+ .bss.xHeapHasBeenInitialised.4589
+                0x20001058        0x4 ./Sources/FreeRTOS/src/heap_2.o
+ .bss.pxCurrentTCB
+                0x2000105c        0x4 ./Sources/FreeRTOS/src/tasks.o
+                0x2000105c                pxCurrentTCB
+ .bss.pxReadyTasksLists
+                0x20001060       0x78 ./Sources/FreeRTOS/src/tasks.o
+ .bss.xDelayedTaskList1
+                0x200010d8       0x14 ./Sources/FreeRTOS/src/tasks.o
+ .bss.xDelayedTaskList2
+                0x200010ec       0x14 ./Sources/FreeRTOS/src/tasks.o
+ .bss.pxDelayedTaskList
+                0x20001100        0x4 ./Sources/FreeRTOS/src/tasks.o
+ .bss.pxOverflowDelayedTaskList
+                0x20001104        0x4 ./Sources/FreeRTOS/src/tasks.o
+ .bss.xPendingReadyList
+                0x20001108       0x14 ./Sources/FreeRTOS/src/tasks.o
+ .bss.xSuspendedTaskList
+                0x2000111c       0x14 ./Sources/FreeRTOS/src/tasks.o
+ .bss.uxCurrentNumberOfTasks
+                0x20001130        0x4 ./Sources/FreeRTOS/src/tasks.o
+ .bss.xTickCount
+                0x20001134        0x4 ./Sources/FreeRTOS/src/tasks.o
+ .bss.uxTopReadyPriority
+                0x20001138        0x4 ./Sources/FreeRTOS/src/tasks.o
+ .bss.xSchedulerRunning
+                0x2000113c        0x4 ./Sources/FreeRTOS/src/tasks.o
+ .bss.uxPendedTicks
+                0x20001140        0x4 ./Sources/FreeRTOS/src/tasks.o
+ .bss.xYieldPending
+                0x20001144        0x4 ./Sources/FreeRTOS/src/tasks.o
+ .bss.xNumOfOverflows
+                0x20001148        0x4 ./Sources/FreeRTOS/src/tasks.o
+ .bss.uxTaskNumber
+                0x2000114c        0x4 ./Sources/FreeRTOS/src/tasks.o
+ .bss.uxSchedulerSuspended
+                0x20001150        0x4 ./Sources/FreeRTOS/src/tasks.o
+ .bss.i.4971    0x20001154        0x4 ./Sources/glcd.o
+ .bss.scoreLeft
+                0x20001158        0x4 ./Sources/main.o
+                0x20001158                scoreLeft
+ .bss.scoreRight
+                0x2000115c        0x4 ./Sources/main.o
+                0x2000115c                scoreRight
+ .bss.leftPaddleInitialized
+                0x20001160        0x1 ./Sources/main.o
+                0x20001160                leftPaddleInitialized
+ .bss.rightPaddleInitialized
+                0x20001161        0x1 ./Sources/main.o
+                0x20001161                rightPaddleInitialized
+ *fill*         0x20001162        0x2 
+ .bss.TaskOneLeft
+                0x20001164        0x4 ./Sources/main.o
+                0x20001164                TaskOneLeft
+ .bss.TaskTwoRight
+                0x20001168        0x4 ./Sources/main.o
+                0x20001168                TaskTwoRight
+ .bss.TaskThreeBall
+                0x2000116c        0x4 ./Sources/main.o
+                0x2000116c                TaskThreeBall
+ .bss.G_Mutex   0x20001170        0x4 ./Sources/main.o
+                0x20001170                G_Mutex
+ .bss.__malloc_sbrk_start
+                0x20001174        0x4 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-nano-mallocr.o)
+                0x20001174                __malloc_sbrk_start
+ .bss.__malloc_free_list
+                0x20001178        0x4 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-nano-mallocr.o)
+                0x20001178                __malloc_free_list
+ .bss.heap_end.4246
+                0x2000117c        0x4 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libnosys.a(sbrk.o)
+ *(COMMON)
+ COMMON         0x20001180      0x408 ./Sources/glcd.o
+                0x20001180                pomX
+                0x20001181                curX
+                0x20001182                barva
+                0x20001183                curY
+                0x20001184                pomY
+                0x20001188                DDRAM
+ COMMON         0x20001588        0x5 ./Sources/main.o
+                0x20001588                result
+ *fill*         0x2000158d        0x3 
+ COMMON         0x20001590        0x4 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-reent.o)
+                0x20001590                errno
+                0x20001594                . = ALIGN (0x4)
+                0x20001594                __bss_end__ = .
+                0x20001594                __END_BSS = .
+
+.heap           0x20001594      0x404 load address 0x00006b1c
+                0x20001598                . = ALIGN (0x8)
+ *fill*         0x20001594        0x4 
+                0x20001598                __end__ = .
+                0x20001598                PROVIDE (end, .)
+                0x20001598                __HeapBase = .
+                0x20001998                . = (. + HEAP_SIZE)
+ *fill*         0x20001598      0x400 
+                0x20001998                __HeapLimit = .
+
+.stack          0x20001998      0x400 load address 0x00006f20
+                0x20001998                . = ALIGN (0x8)
+                0x20001d98                . = (. + STACK_SIZE)
+ *fill*         0x20001998      0x400 
+                0x20003000                __StackTop = (ORIGIN (m_data) + 0x4000)
+                0x20002c00                __StackLimit = (__StackTop - STACK_SIZE)
+                0x20003000                PROVIDE (__stack, __StackTop)
+
+.ARM.attributes
+                0x00000000       0x28
+ *(.ARM.attributes)
+ .ARM.attributes
+                0x00000000       0x1e c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m/crti.o
+ .ARM.attributes
+                0x0000001e       0x2c c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m/crtbegin.o
+ .ARM.attributes
+                0x0000004a       0x1b c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m/crt0.o
+ .ARM.attributes
+                0x00000065       0x32 ./Sources/FreeRTOS/src/heap_2.o
+ .ARM.attributes
+                0x00000097       0x32 ./Sources/FreeRTOS/src/list.o
+ .ARM.attributes
+                0x000000c9       0x32 ./Sources/FreeRTOS/src/queue.o
+ .ARM.attributes
+                0x000000fb       0x32 ./Sources/FreeRTOS/src/tasks.o
+ .ARM.attributes
+                0x0000012d       0x32 ./Sources/FreeRTOS/port/port.o
+ .ARM.attributes
+                0x0000015f       0x1b ./Sources/FreeRTOS/startup_MKL25Z4.o
+ .ARM.attributes
+                0x0000017a       0x32 ./Sources/drv_gpio.o
+ .ARM.attributes
+                0x000001ac       0x32 ./Sources/drv_uart.o
+ .ARM.attributes
+                0x000001de       0x32 ./Sources/glcd.o
+ .ARM.attributes
+                0x00000210       0x32 ./Sources/main.o
+ .ARM.attributes
+                0x00000242       0x32 ./Project_Settings/Startup_Code/system_MKL25Z4.o
+ .ARM.attributes
+                0x00000274       0x1e c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m\libgcc.a(_udivsi3.o)
+ .ARM.attributes
+                0x00000292       0x1e c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m\libgcc.a(_dvmd_tls.o)
+ .ARM.attributes
+                0x000002b0       0x2c c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-exit.o)
+ .ARM.attributes
+                0x000002dc       0x2c c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-impure.o)
+ .ARM.attributes
+                0x00000308       0x2c c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-init.o)
+ .ARM.attributes
+                0x00000334       0x2c c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-memcpy-stub.o)
+ .ARM.attributes
+                0x00000360       0x2c c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-memset.o)
+ .ARM.attributes
+                0x0000038c       0x2c c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-rand.o)
+ .ARM.attributes
+                0x000003b8       0x2c c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-sprintf.o)
+ .ARM.attributes
+                0x000003e4       0x2c c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-svfprintf.o)
+ .ARM.attributes
+                0x00000410       0x2c c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-vfprintf_i.o)
+ .ARM.attributes
+                0x0000043c       0x2c c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-malloc.o)
+ .ARM.attributes
+                0x00000468       0x2c c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-memchr-stub.o)
+ .ARM.attributes
+                0x00000494       0x2c c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-memmove.o)
+ .ARM.attributes
+                0x000004c0       0x2c c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-nano-freer.o)
+ .ARM.attributes
+                0x000004ec       0x2c c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-nano-mallocr.o)
+ .ARM.attributes
+                0x00000518       0x2c c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-nano-reallocr.o)
+ .ARM.attributes
+                0x00000544       0x2c c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-sbrkr.o)
+ .ARM.attributes
+                0x00000570       0x2c c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-strlen.o)
+ .ARM.attributes
+                0x0000059c       0x2c c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-nano-msizer.o)
+ .ARM.attributes
+                0x000005c8       0x2c c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-reent.o)
+ .ARM.attributes
+                0x000005f4       0x2c c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m\libgcc.a(_muldi3.o)
+ .ARM.attributes
+                0x00000620       0x2c c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libnosys.a(sbrk.o)
+ .ARM.attributes
+                0x0000064c       0x2c c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libnosys.a(_exit.o)
+ .ARM.attributes
+                0x00000678       0x2c c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m/crtend.o
+ .ARM.attributes
+                0x000006a4       0x1e c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m/crtn.o
+                0x00000001                ASSERT ((__StackLimit >= __HeapLimit), region m_data overflowed with stack and heap)
+OUTPUT(finalnik.elf elf32-littlearm)
+
+.debug_info     0x00000000     0x47d4
+ .debug_info    0x00000000      0x2dc ./Sources/FreeRTOS/src/heap_2.o
+ .debug_info    0x000002dc      0x29d ./Sources/FreeRTOS/src/list.o
+ .debug_info    0x00000579      0xa1d ./Sources/FreeRTOS/src/queue.o
+ .debug_info    0x00000f96      0xe8d ./Sources/FreeRTOS/src/tasks.o
+ .debug_info    0x00001e23      0x213 ./Sources/FreeRTOS/port/port.o
+ .debug_info    0x00002036       0xab ./Sources/FreeRTOS/startup_MKL25Z4.o
+ .debug_info    0x000020e1      0x4f6 ./Sources/drv_gpio.o
+ .debug_info    0x000025d7      0x5c5 ./Sources/drv_uart.o
+ .debug_info    0x00002b9c      0xe47 ./Sources/glcd.o
+ .debug_info    0x000039e3      0x78d ./Sources/main.o
+ .debug_info    0x00004170      0x664 ./Project_Settings/Startup_Code/system_MKL25Z4.o
+
+.debug_abbrev   0x00000000     0x100b
+ .debug_abbrev  0x00000000      0x153 ./Sources/FreeRTOS/src/heap_2.o
+ .debug_abbrev  0x00000153       0xbf ./Sources/FreeRTOS/src/list.o
+ .debug_abbrev  0x00000212      0x189 ./Sources/FreeRTOS/src/queue.o
+ .debug_abbrev  0x0000039b      0x21c ./Sources/FreeRTOS/src/tasks.o
+ .debug_abbrev  0x000005b7      0x107 ./Sources/FreeRTOS/port/port.o
+ .debug_abbrev  0x000006be       0x14 ./Sources/FreeRTOS/startup_MKL25Z4.o
+ .debug_abbrev  0x000006d2      0x18e ./Sources/drv_gpio.o
+ .debug_abbrev  0x00000860      0x1c1 ./Sources/drv_uart.o
+ .debug_abbrev  0x00000a21      0x2c4 ./Sources/glcd.o
+ .debug_abbrev  0x00000ce5      0x205 ./Sources/main.o
+ .debug_abbrev  0x00000eea      0x121 ./Project_Settings/Startup_Code/system_MKL25Z4.o
+
+.debug_aranges  0x00000000      0x5e0
+ .debug_aranges
+                0x00000000       0x40 ./Sources/FreeRTOS/src/heap_2.o
+ .debug_aranges
+                0x00000040       0x40 ./Sources/FreeRTOS/src/list.o
+ .debug_aranges
+                0x00000080       0xd0 ./Sources/FreeRTOS/src/queue.o
+ .debug_aranges
+                0x00000150      0x150 ./Sources/FreeRTOS/src/tasks.o
+ .debug_aranges
+                0x000002a0       0x80 ./Sources/FreeRTOS/port/port.o
+ .debug_aranges
+                0x00000320       0x20 ./Sources/FreeRTOS/startup_MKL25Z4.o
+ .debug_aranges
+                0x00000340       0x40 ./Sources/drv_gpio.o
+ .debug_aranges
+                0x00000380       0x60 ./Sources/drv_uart.o
+ .debug_aranges
+                0x000003e0      0x158 ./Sources/glcd.o
+ .debug_aranges
+                0x00000538       0x80 ./Sources/main.o
+ .debug_aranges
+                0x000005b8       0x28 ./Project_Settings/Startup_Code/system_MKL25Z4.o
+
+.debug_ranges   0x00000000      0x520
+ .debug_ranges  0x00000000       0x30 ./Sources/FreeRTOS/src/heap_2.o
+ .debug_ranges  0x00000030       0x30 ./Sources/FreeRTOS/src/list.o
+ .debug_ranges  0x00000060       0xc0 ./Sources/FreeRTOS/src/queue.o
+ .debug_ranges  0x00000120      0x140 ./Sources/FreeRTOS/src/tasks.o
+ .debug_ranges  0x00000260       0x70 ./Sources/FreeRTOS/port/port.o
+ .debug_ranges  0x000002d0       0x30 ./Sources/drv_gpio.o
+ .debug_ranges  0x00000300       0x50 ./Sources/drv_uart.o
+ .debug_ranges  0x00000350      0x148 ./Sources/glcd.o
+ .debug_ranges  0x00000498       0x70 ./Sources/main.o
+ .debug_ranges  0x00000508       0x18 ./Project_Settings/Startup_Code/system_MKL25Z4.o
+
+.debug_macro    0x00000000     0x9d5e
+ .debug_macro   0x00000000      0x162 ./Sources/FreeRTOS/src/heap_2.o
+ .debug_macro   0x00000162      0x143 ./Sources/FreeRTOS/src/list.o
+ .debug_macro   0x000002a5      0x1bf ./Sources/FreeRTOS/src/queue.o
+ .debug_macro   0x00000464      0x2a6 ./Sources/FreeRTOS/src/queue.o
+ .debug_macro   0x0000070a       0x10 ./Sources/FreeRTOS/src/queue.o
+ .debug_macro   0x0000071a       0x35 ./Sources/FreeRTOS/src/queue.o
+ .debug_macro   0x0000074f       0xb0 ./Sources/FreeRTOS/src/queue.o
+ .debug_macro   0x000007ff      0x1f8 ./Sources/FreeRTOS/src/tasks.o
+ .debug_macro   0x000009f7       0x16 ./Sources/FreeRTOS/src/tasks.o
+ .debug_macro   0x00000a0d      0x18f ./Sources/FreeRTOS/port/port.o
+ .debug_macro   0x00000b9c       0xcf ./Sources/FreeRTOS/port/port.o
+ .debug_macro   0x00000c6b       0x18 ./Sources/FreeRTOS/port/port.o
+ .debug_macro   0x00000c83       0x46 ./Sources/FreeRTOS/port/port.o
+ .debug_macro   0x00000cc9       0x8c ./Sources/drv_gpio.o
+ .debug_macro   0x00000d55       0x16 ./Sources/drv_gpio.o
+ .debug_macro   0x00000d6b       0x3a ./Sources/drv_gpio.o
+ .debug_macro   0x00000da5       0x3a ./Sources/drv_gpio.o
+ .debug_macro   0x00000ddf       0x26 ./Sources/drv_gpio.o
+ .debug_macro   0x00000e05      0x306 ./Sources/drv_gpio.o
+ .debug_macro   0x0000110b       0xb7 ./Sources/drv_gpio.o
+ .debug_macro   0x000011c2     0x839f ./Sources/drv_gpio.o
+ .debug_macro   0x00009561       0x16 ./Sources/drv_gpio.o
+ .debug_macro   0x00009577       0x9e ./Sources/drv_uart.o
+ .debug_macro   0x00009615       0x16 ./Sources/drv_uart.o
+ .debug_macro   0x0000962b       0xed ./Sources/glcd.o
+ .debug_macro   0x00009718      0x261 ./Sources/main.o
+ .debug_macro   0x00009979       0x7e ./Sources/main.o
+ .debug_macro   0x000099f7       0x1c ./Sources/main.o
+ .debug_macro   0x00009a13       0x10 ./Sources/main.o
+ .debug_macro   0x00009a23       0x10 ./Sources/main.o
+ .debug_macro   0x00009a33       0x22 ./Sources/main.o
+ .debug_macro   0x00009a55       0xbd ./Sources/main.o
+ .debug_macro   0x00009b12       0x16 ./Sources/main.o
+ .debug_macro   0x00009b28      0x14a ./Sources/main.o
+ .debug_macro   0x00009c72       0x22 ./Sources/main.o
+ .debug_macro   0x00009c94       0x7e ./Project_Settings/Startup_Code/system_MKL25Z4.o
+ .debug_macro   0x00009d12       0x4c ./Project_Settings/Startup_Code/system_MKL25Z4.o
+
+.debug_line     0x00000000     0x33b1
+ .debug_line    0x00000000      0x3cc ./Sources/FreeRTOS/src/heap_2.o
+ .debug_line    0x000003cc      0x38f ./Sources/FreeRTOS/src/list.o
+ .debug_line    0x0000075b      0x84a ./Sources/FreeRTOS/src/queue.o
+ .debug_line    0x00000fa5      0xaa9 ./Sources/FreeRTOS/src/tasks.o
+ .debug_line    0x00001a4e      0x377 ./Sources/FreeRTOS/port/port.o
+ .debug_line    0x00001dc5       0x95 ./Sources/FreeRTOS/startup_MKL25Z4.o
+ .debug_line    0x00001e5a      0x25a ./Sources/drv_gpio.o
+ .debug_line    0x000020b4      0x2be ./Sources/drv_uart.o
+ .debug_line    0x00002372      0x7b8 ./Sources/glcd.o
+ .debug_line    0x00002b2a      0x60c ./Sources/main.o
+ .debug_line    0x00003136      0x27b ./Project_Settings/Startup_Code/system_MKL25Z4.o
+
+.debug_str      0x00000000    0x3bdd4
+ .debug_str     0x00000000     0x7216 ./Sources/FreeRTOS/src/heap_2.o
+                               0x7412 (size before relaxing)
+ .debug_str     0x00007216      0x15d ./Sources/FreeRTOS/src/list.o
+                               0x7194 (size before relaxing)
+ .debug_str     0x00007373     0x1f6a ./Sources/FreeRTOS/src/queue.o
+                               0x9109 (size before relaxing)
+ .debug_str     0x000092dd     0x14a8 ./Sources/FreeRTOS/src/tasks.o
+                               0x959e (size before relaxing)
+ .debug_str     0x0000a785      0x96d ./Sources/FreeRTOS/port/port.o
+                               0x665d (size before relaxing)
+ .debug_str     0x0000b0f2    0x2f0e7 ./Sources/drv_gpio.o
+                              0x32131 (size before relaxing)
+ .debug_str     0x0003a1d9      0x279 ./Sources/drv_uart.o
+                              0x32280 (size before relaxing)
+ .debug_str     0x0003a452      0x30d ./Sources/glcd.o
+                              0x3235d (size before relaxing)
+ .debug_str     0x0003a75f     0x13ed ./Sources/main.o
+                              0x3917a (size before relaxing)
+ .debug_str     0x0003bb4c      0x288 ./Project_Settings/Startup_Code/system_MKL25Z4.o
+                              0x322a5 (size before relaxing)
+
+.comment        0x00000000       0x70
+ .comment       0x00000000       0x70 ./Sources/FreeRTOS/src/heap_2.o
+                                 0x71 (size before relaxing)
+ .comment       0x00000000       0x71 ./Sources/FreeRTOS/src/list.o
+ .comment       0x00000000       0x71 ./Sources/FreeRTOS/src/queue.o
+ .comment       0x00000000       0x71 ./Sources/FreeRTOS/src/tasks.o
+ .comment       0x00000000       0x71 ./Sources/FreeRTOS/port/port.o
+ .comment       0x00000000       0x71 ./Sources/drv_gpio.o
+ .comment       0x00000000       0x71 ./Sources/drv_uart.o
+ .comment       0x00000000       0x71 ./Sources/glcd.o
+ .comment       0x00000000       0x71 ./Sources/main.o
+ .comment       0x00000000       0x71 ./Project_Settings/Startup_Code/system_MKL25Z4.o
+
+.debug_frame    0x00000000     0x1790
+ .debug_frame   0x00000000       0xa8 ./Sources/FreeRTOS/src/heap_2.o
+ .debug_frame   0x000000a8       0xb0 ./Sources/FreeRTOS/src/list.o
+ .debug_frame   0x00000158      0x2f0 ./Sources/FreeRTOS/src/queue.o
+ .debug_frame   0x00000448      0x4dc ./Sources/FreeRTOS/src/tasks.o
+ .debug_frame   0x00000924      0x16c ./Sources/FreeRTOS/port/port.o
+ .debug_frame   0x00000a90       0xac ./Sources/drv_gpio.o
+ .debug_frame   0x00000b3c      0x124 ./Sources/drv_uart.o
+ .debug_frame   0x00000c60      0x4f0 ./Sources/glcd.o
+ .debug_frame   0x00001150      0x1a8 ./Sources/main.o
+ .debug_frame   0x000012f8       0x4c ./Project_Settings/Startup_Code/system_MKL25Z4.o
+ .debug_frame   0x00001344       0x20 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m\libgcc.a(_udivsi3.o)
+ .debug_frame   0x00001364       0x28 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-exit.o)
+ .debug_frame   0x0000138c       0x2c c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-init.o)
+ .debug_frame   0x000013b8       0x28 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-memcpy-stub.o)
+ .debug_frame   0x000013e0       0x20 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-memset.o)
+ .debug_frame   0x00001400       0x44 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-rand.o)
+ .debug_frame   0x00001444       0x4c c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-sprintf.o)
+ .debug_frame   0x00001490       0x74 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-svfprintf.o)
+ .debug_frame   0x00001504       0x54 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-vfprintf_i.o)
+ .debug_frame   0x00001558       0x40 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-malloc.o)
+ .debug_frame   0x00001598       0x20 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-memchr-stub.o)
+ .debug_frame   0x000015b8       0x2c c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-memmove.o)
+ .debug_frame   0x000015e4       0x2c c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-nano-freer.o)
+ .debug_frame   0x00001610       0x2c c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-nano-mallocr.o)
+ .debug_frame   0x0000163c       0x30 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-nano-reallocr.o)
+ .debug_frame   0x0000166c       0x2c c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-sbrkr.o)
+ .debug_frame   0x00001698       0x20 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-strlen.o)
+ .debug_frame   0x000016b8       0x20 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-nano-msizer.o)
+ .debug_frame   0x000016d8       0x48 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libg_s.a(lib_a-reent.o)
+ .debug_frame   0x00001720       0x30 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/armv6-m\libgcc.a(_muldi3.o)
+ .debug_frame   0x00001750       0x20 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libnosys.a(sbrk.o)
+ .debug_frame   0x00001770       0x20 c:/freescale/kds_v3/toolchain/bin/../lib/gcc/arm-none-eabi/4.8.4/../../../../arm-none-eabi/lib/armv6-m\libnosys.a(_exit.o)
